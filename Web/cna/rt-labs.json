@@ -6,13 +6,13 @@
   "country": "Sweden",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 0.0,
-  "current_count": 41,
-  "deviation_pct": 999999.0,
+  "baseline_avg": 11.0,
+  "current_count": 30,
+  "deviation_pct": 172.7,
   "days_since_last_cve": 7,
   "std_dev": null,
-  "threshold_low": 0.0,
-  "threshold_high": 0.0,
+  "threshold_low": 5.5,
+  "threshold_high": 27.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 0,
+      "count": 11,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 41,
+      "count": 30,
       "is_current": true
     }
   ]

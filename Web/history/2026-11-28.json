@@ -1,49 +1,19 @@
 {
   "date": "2026-11-28",
-  "generated_at": "2026-11-28T15:08:29.795619",
+  "generated_at": "2026-11-28T23:26:50.692808",
   "total_cnas": 606,
-  "cnas_growth": 107,
-  "cnas_normal": 117,
-  "cnas_declining": 210,
-  "cnas_inactive": 172,
+  "cnas_growth": 108,
+  "cnas_normal": 114,
+  "cnas_declining": 211,
+  "cnas_inactive": 173,
   "top_growth": [
     {
-      "cna_name": "POSIT",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "rt-labs",
-      "current_count": 41,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Circutor",
+      "cna_name": "Uniview",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "OS-S",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "openam-jp",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "ClickHouse",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 14,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Westell",
+      "cna_name": "WrenSecurity",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -53,8 +23,38 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Illumio",
-      "current_count": 2,
+      "cna_name": "B.Braun",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "gnutls",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airoha",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "SDC",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Opera",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "OS-S",
+      "current_count": 3,
       "deviation_pct": 999999.0
     }
   ],
