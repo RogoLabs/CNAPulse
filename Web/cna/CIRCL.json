@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://vulnerability.circl.lu/search?assigner=CIRCL",
   "country": "Luxembourg",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 41.5,
   "current_count": 99,
   "deviation_pct": 138.6,
