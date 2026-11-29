@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://www.jfrog.com/confluence/display/RTF/Fixed+Security+Vulnerabilities",
   "country": "Israel",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 7.78,
+  "status": "Normal",
+  "baseline_avg": 8.62,
   "current_count": 5,
-  "deviation_pct": -35.7,
-  "days_since_last_cve": 12,
-  "std_dev": 10.49,
-  "threshold_low": 3.89,
-  "threshold_high": 19.44,
+  "deviation_pct": -42.0,
+  "days_since_last_cve": 13,
+  "std_dev": 10.88,
+  "threshold_low": 4.31,
+  "threshold_high": 21.56,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {
