@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://docs.djangoproject.com/en/stable/releases/security/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 4.75,
+  "status": "Growth",
+  "baseline_avg": 4.5,
   "current_count": 6,
-  "deviation_pct": 26.3,
-  "days_since_last_cve": 26,
-  "std_dev": 1.83,
-  "threshold_low": 2.38,
-  "threshold_high": 11.88,
+  "deviation_pct": 33.3,
+  "days_since_last_cve": 27,
+  "std_dev": 2.62,
+  "threshold_low": 2.25,
+  "threshold_high": 11.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {

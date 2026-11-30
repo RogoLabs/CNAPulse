@@ -1,20 +1,15 @@
 {
   "date": "2026-11-30",
-  "generated_at": "2026-11-30T06:33:29.685053",
+  "generated_at": "2026-11-30T22:02:21.669213",
   "total_cnas": 606,
-  "cnas_growth": 109,
+  "cnas_growth": 112,
   "cnas_normal": 110,
-  "cnas_declining": 214,
+  "cnas_declining": 211,
   "cnas_inactive": 173,
   "top_growth": [
     {
-      "cna_name": "WrenSecurity",
+      "cna_name": "securepoint",
       "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pydantic",
-      "current_count": 11,
       "deviation_pct": 999999.0
     },
     {
@@ -23,13 +18,8 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Airoha",
+      "cna_name": "openam-jp",
       "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Akrites",
-      "current_count": 10,
       "deviation_pct": 999999.0
     },
     {
@@ -38,22 +28,32 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "openEuler",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Uniview",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AxxonSoft",
+      "cna_name": "NetDEF",
       "current_count": 5,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Nitro",
+      "cna_name": "B.Braun",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Akrites",
+      "current_count": 10,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Illumio",
+      "current_count": 2,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airoha",
       "current_count": 1,
       "deviation_pct": 999999.0
     }
@@ -100,14 +100,14 @@
       "deviation_pct": -54.5
     },
     {
-      "cna_name": "Kaspersky",
-      "current_count": 1,
-      "deviation_pct": -63.6
+      "cna_name": "Secur0",
+      "current_count": 4,
+      "deviation_pct": -54.5
     },
     {
-      "cna_name": "Hackrate",
-      "current_count": 1,
-      "deviation_pct": -63.6
+      "cna_name": "TPLink",
+      "current_count": 7,
+      "deviation_pct": -57.1
     }
   ]
 }
