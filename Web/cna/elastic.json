@@ -6,17 +6,17 @@
   "country": "Netherlands",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 16.67,
+  "baseline_avg": 16.58,
   "current_count": 30,
-  "deviation_pct": 80.0,
-  "days_since_last_cve": 6,
-  "std_dev": 18.62,
-  "threshold_low": 8.33,
-  "threshold_high": 41.67,
+  "deviation_pct": 80.9,
+  "days_since_last_cve": 7,
+  "std_dev": 18.69,
+  "threshold_low": 8.29,
+  "threshold_high": 41.46,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 3,
+      "count": 2,
       "is_current": false
     },
     {

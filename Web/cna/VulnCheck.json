@@ -6,13 +6,13 @@
   "country": "USA",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 823.5,
-  "current_count": 2846,
-  "deviation_pct": 245.6,
+  "baseline_avg": 824.33,
+  "current_count": 2918,
+  "deviation_pct": 254.0,
   "days_since_last_cve": 0,
-  "std_dev": 642.21,
-  "threshold_low": 411.75,
-  "threshold_high": 2058.75,
+  "std_dev": 631.41,
+  "threshold_low": 412.17,
+  "threshold_high": 2060.83,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 2846,
+      "count": 2918,
       "is_current": true
     }
   ]

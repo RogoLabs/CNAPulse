@@ -6,13 +6,13 @@
   "country": "Israel",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 8.62,
-  "current_count": 5,
-  "deviation_pct": -42.0,
-  "days_since_last_cve": 14,
-  "std_dev": 10.88,
-  "threshold_low": 4.31,
-  "threshold_high": 21.56,
+  "baseline_avg": 9.0,
+  "current_count": 2,
+  "deviation_pct": -77.8,
+  "days_since_last_cve": 15,
+  "std_dev": 10.66,
+  "threshold_low": 4.5,
+  "threshold_high": 22.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 5,
+      "count": 2,
       "is_current": true
     }
   ]
