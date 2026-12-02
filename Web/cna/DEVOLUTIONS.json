@@ -6,17 +6,17 @@
   "country": "Canada",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 8.91,
+  "baseline_avg": 8.73,
   "current_count": 22,
-  "deviation_pct": 146.9,
-  "days_since_last_cve": 6,
-  "std_dev": 5.05,
-  "threshold_low": 4.45,
-  "threshold_high": 22.27,
+  "deviation_pct": 152.1,
+  "days_since_last_cve": 7,
+  "std_dev": 5.2,
+  "threshold_low": 4.36,
+  "threshold_high": 21.82,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 6,
+      "count": 4,
       "is_current": false
     },
     {
