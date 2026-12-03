@@ -6,13 +6,13 @@
   "country": "Estonia",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 508.17,
-  "current_count": 817,
-  "deviation_pct": 60.8,
-  "days_since_last_cve": 1,
-  "std_dev": 290.0,
-  "threshold_low": 254.08,
-  "threshold_high": 1270.42,
+  "baseline_avg": 509.42,
+  "current_count": 802,
+  "deviation_pct": 57.4,
+  "days_since_last_cve": 2,
+  "std_dev": 300.12,
+  "threshold_low": 254.71,
+  "threshold_high": 1273.54,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 817,
+      "count": 802,
       "is_current": true
     }
   ]

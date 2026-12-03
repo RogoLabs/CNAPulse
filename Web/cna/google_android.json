@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://source.android.com/security/bulletin",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 31.8,
-  "current_count": 139,
-  "deviation_pct": 337.1,
-  "days_since_last_cve": 29,
-  "std_dev": 32.36,
-  "threshold_low": 15.9,
-  "threshold_high": 79.5,
+  "status": "Declining",
+  "baseline_avg": 45.7,
+  "current_count": 0,
+  "deviation_pct": -100.0,
+  "days_since_last_cve": 30,
+  "std_dev": 52.87,
+  "threshold_low": 22.85,
+  "threshold_high": 114.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 139,
+      "count": 0,
       "is_current": true
     }
   ]

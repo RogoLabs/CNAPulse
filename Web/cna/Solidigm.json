@@ -1,22 +1,22 @@
 {
-  "assigner_id": "f946a70c-00eb-42ce-8e9b-634d1f7b5a6f",
+  "assigner_id": "unknown",
   "cna_name": "Solidigm",
   "cna_org_name": "Solidigm",
   "cna_advisory_url": "https://www.solidigm.com/support-page/support-security.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 2.0,
+  "status": "Inactive",
+  "baseline_avg": 0.0,
   "current_count": 0,
-  "deviation_pct": -100.0,
-  "days_since_last_cve": 389,
+  "deviation_pct": 0.0,
+  "days_since_last_cve": null,
   "std_dev": null,
-  "threshold_low": 1.0,
-  "threshold_high": 5.0,
+  "threshold_low": 0.0,
+  "threshold_high": 0.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
