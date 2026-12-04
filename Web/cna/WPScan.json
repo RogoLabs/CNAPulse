@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://wpscan.com/wordpresses",
   "country": "France",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 172.58,
-  "current_count": 396,
-  "deviation_pct": 129.5,
-  "days_since_last_cve": 5,
-  "std_dev": 223.94,
-  "threshold_low": 86.29,
-  "threshold_high": 431.46,
+  "status": "Normal",
+  "baseline_avg": 175.25,
+  "current_count": 373,
+  "deviation_pct": 112.8,
+  "days_since_last_cve": 0,
+  "std_dev": 226.61,
+  "threshold_low": 87.62,
+  "threshold_high": 438.12,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 396,
+      "count": 373,
       "is_current": true
     }
   ]

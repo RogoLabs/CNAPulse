@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://secur0.com/en/cna/cve-list",
   "country": "Spain",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 9.0,
-  "current_count": 3,
-  "deviation_pct": -66.7,
-  "days_since_last_cve": 2,
-  "std_dev": 4.85,
-  "threshold_low": 4.5,
-  "threshold_high": 22.5,
+  "status": "Normal",
+  "baseline_avg": 9.2,
+  "current_count": 8,
+  "deviation_pct": -13.0,
+  "days_since_last_cve": 1,
+  "std_dev": 4.76,
+  "threshold_low": 4.6,
+  "threshold_high": 23.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 3,
+      "count": 8,
       "is_current": true
     }
   ]

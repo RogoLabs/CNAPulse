@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://enterprise.github.com/releases",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 3.64,
-  "current_count": 11,
-  "deviation_pct": 202.5,
-  "days_since_last_cve": 15,
-  "std_dev": 1.5,
-  "threshold_low": 1.82,
-  "threshold_high": 9.09,
+  "status": "Normal",
+  "baseline_avg": 3.91,
+  "current_count": 8,
+  "deviation_pct": 104.7,
+  "days_since_last_cve": 16,
+  "std_dev": 2.3,
+  "threshold_low": 1.95,
+  "threshold_high": 9.77,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 11,
+      "count": 8,
       "is_current": true
     }
   ]

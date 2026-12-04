@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://lore.kernel.org/linux-cve-announce/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 789.17,
-  "current_count": 1805,
-  "deviation_pct": 128.7,
-  "days_since_last_cve": 3,
-  "std_dev": 585.15,
-  "threshold_low": 394.58,
-  "threshold_high": 1972.92,
+  "status": "Growth",
+  "baseline_avg": 789.0,
+  "current_count": 2429,
+  "deviation_pct": 207.9,
+  "days_since_last_cve": 1,
+  "std_dev": 568.78,
+  "threshold_low": 394.5,
+  "threshold_high": 1972.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 105,
+      "count": 103,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 1805,
+      "count": 2429,
       "is_current": true
     }
   ]

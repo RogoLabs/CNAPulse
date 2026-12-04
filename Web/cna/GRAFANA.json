@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://grafana.com/security/security-advisories/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 6.91,
-  "current_count": 17,
-  "deviation_pct": 146.1,
-  "days_since_last_cve": 9,
+  "current_count": 34,
+  "deviation_pct": 392.1,
+  "days_since_last_cve": 0,
   "std_dev": 3.62,
   "threshold_low": 3.45,
   "threshold_high": 17.27,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 17,
+      "count": 34,
       "is_current": true
     }
   ]

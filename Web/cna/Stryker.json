@@ -1,15 +1,15 @@
 {
-  "assigner_id": "unknown",
+  "assigner_id": "bb7d2aeb-44ed-46d0-a7b7-671e03a2d5cb",
   "cna_name": "Stryker",
   "cna_org_name": "Stryker Corporation",
   "cna_advisory_url": "https://www.stryker.com/us/en/about/governance/cyber-security/product-security.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Inactive",
+  "status": "Growth",
   "baseline_avg": 0.0,
-  "current_count": 0,
-  "deviation_pct": 0.0,
-  "days_since_last_cve": null,
+  "current_count": 3,
+  "deviation_pct": 999999.0,
+  "days_since_last_cve": 0,
   "std_dev": null,
   "threshold_low": 0.0,
   "threshold_high": 0.0,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 0,
+      "count": 3,
       "is_current": true
     }
   ]

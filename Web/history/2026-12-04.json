@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T09:31:31.934770",
+  "total_cnas": 613,
+  "cnas_growth": 94,
+  "cnas_normal": 123,
+  "cnas_declining": 217,
+  "cnas_inactive": 179,
+  "top_growth": [
+    {
+      "cna_name": "Linaro",
+      "current_count": 9,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "SDC",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "AISLE",
+      "current_count": 68,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airoha",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Akrites",
+      "current_count": 10,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Uniview",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "openEuler",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "f5",
+      "current_count": 23,
+      "deviation_pct": 130.0
+    },
+    {
+      "cna_name": "hpe",
+      "current_count": 54,
+      "deviation_pct": 16.4
+    },
+    {
+      "cna_name": "drupal",
+      "current_count": 52,
+      "deviation_pct": 9.0
+    },
+    {
+      "cna_name": "Fortra",
+      "current_count": 3,
+      "deviation_pct": -14.3
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 8,
+      "deviation_pct": -27.3
+    },
+    {
+      "cna_name": "GV",
+      "current_count": 9,
+      "deviation_pct": -35.7
+    },
+    {
+      "cna_name": "Netskope",
+      "current_count": 1,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "netapp",
+      "current_count": 1,
+      "deviation_pct": -41.7
+    },
+    {
+      "cna_name": "OpenVPN",
+      "current_count": 2,
+      "deviation_pct": -47.1
+    },
+    {
+      "cna_name": "imaginationtech",
+      "current_count": 3,
+      "deviation_pct": -47.1
+    }
+  ]
+}

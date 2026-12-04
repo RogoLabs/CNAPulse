@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://cisa.gov/icsa",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 48.0,
-  "current_count": 16,
-  "deviation_pct": -66.7,
-  "days_since_last_cve": 8,
-  "std_dev": 25.98,
-  "threshold_low": 24.0,
-  "threshold_high": 120.0,
+  "status": "Normal",
+  "baseline_avg": 48.17,
+  "current_count": 24,
+  "deviation_pct": -50.2,
+  "days_since_last_cve": 1,
+  "std_dev": 25.09,
+  "threshold_low": 24.08,
+  "threshold_high": 120.42,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 16,
+      "count": 24,
       "is_current": true
     }
   ]
