@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.watchguard.com/wgrd-psirt/advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 11.5,
-  "current_count": 49,
-  "deviation_pct": 326.1,
-  "days_since_last_cve": 1,
-  "std_dev": 10.45,
-  "threshold_low": 5.75,
-  "threshold_high": 28.75,
+  "status": "Growth",
+  "baseline_avg": 11.9,
+  "current_count": 45,
+  "deviation_pct": 278.2,
+  "days_since_last_cve": 2,
+  "std_dev": 10.88,
+  "threshold_low": 5.95,
+  "threshold_high": 29.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 49,
+      "count": 45,
       "is_current": true
     }
   ]

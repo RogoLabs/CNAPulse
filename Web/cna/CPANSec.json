@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://lists.security.metacpan.org/cve-announce/",
   "country": "Canada",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 34.83,
-  "current_count": 71,
-  "deviation_pct": 103.8,
+  "status": "Normal",
+  "baseline_avg": 35.25,
+  "current_count": 66,
+  "deviation_pct": 87.2,
   "days_since_last_cve": 3,
-  "std_dev": 34.93,
-  "threshold_low": 17.42,
-  "threshold_high": 87.08,
+  "std_dev": 35.7,
+  "threshold_low": 17.62,
+  "threshold_high": 88.12,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 71,
+      "count": 66,
       "is_current": true
     }
   ]

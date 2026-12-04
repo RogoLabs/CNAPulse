@@ -1,40 +1,20 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T09:31:31.934770",
-  "total_cnas": 613,
-  "cnas_growth": 94,
-  "cnas_normal": 123,
-  "cnas_declining": 217,
-  "cnas_inactive": 179,
+  "generated_at": "2026-12-04T20:23:27.949857",
+  "total_cnas": 609,
+  "cnas_growth": 115,
+  "cnas_normal": 108,
+  "cnas_declining": 211,
+  "cnas_inactive": 175,
   "top_growth": [
     {
-      "cna_name": "Linaro",
-      "current_count": 9,
+      "cna_name": "openEuler",
+      "current_count": 4,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Airlock",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "SDC",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 68,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Stryker",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Airoha",
-      "current_count": 1,
+      "cna_name": "Pydantic",
+      "current_count": 11,
       "deviation_pct": 999999.0
     },
     {
@@ -43,71 +23,91 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Uniview",
+      "cna_name": "openam-jp",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "openEuler",
-      "current_count": 4,
+      "cna_name": "samsungsemiconductor",
+      "current_count": 35,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Symfony",
-      "current_count": 46,
+      "cna_name": "POSIT",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Opera",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "B.Braun",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Westell",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Illumio",
+      "current_count": 2,
       "deviation_pct": 999999.0
     }
   ],
   "top_declining": [
     {
-      "cna_name": "f5",
-      "current_count": 23,
-      "deviation_pct": 130.0
-    },
-    {
-      "cna_name": "hpe",
-      "current_count": 54,
-      "deviation_pct": 16.4
-    },
-    {
-      "cna_name": "drupal",
-      "current_count": 52,
-      "deviation_pct": 9.0
-    },
-    {
-      "cna_name": "Fortra",
+      "cna_name": "NEC",
       "current_count": 3,
-      "deviation_pct": -14.3
+      "deviation_pct": 5.9
     },
     {
-      "cna_name": "Foxit",
-      "current_count": 8,
-      "deviation_pct": -27.3
+      "cna_name": "TV",
+      "current_count": 6,
+      "deviation_pct": 0.0
     },
     {
-      "cna_name": "GV",
-      "current_count": 9,
-      "deviation_pct": -35.7
+      "cna_name": "huawei",
+      "current_count": 15,
+      "deviation_pct": -18.5
     },
     {
-      "cna_name": "Netskope",
-      "current_count": 1,
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
       "deviation_pct": -40.0
     },
     {
-      "cna_name": "netapp",
-      "current_count": 1,
-      "deviation_pct": -41.7
-    },
-    {
-      "cna_name": "OpenVPN",
+      "cna_name": "Zoom",
       "current_count": 2,
       "deviation_pct": -47.1
     },
     {
-      "cna_name": "imaginationtech",
+      "cna_name": "icscert",
+      "current_count": 24,
+      "deviation_pct": -50.2
+    },
+    {
+      "cna_name": "kubernetes",
+      "current_count": 1,
+      "deviation_pct": -53.8
+    },
+    {
+      "cna_name": "hikvision",
+      "current_count": 2,
+      "deviation_pct": -54.5
+    },
+    {
+      "cna_name": "Gitea",
+      "current_count": 20,
+      "deviation_pct": -58.8
+    },
+    {
+      "cna_name": "XEN",
       "current_count": 3,
-      "deviation_pct": -47.1
+      "deviation_pct": -59.6
     }
   ]
 }
