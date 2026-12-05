@@ -6,17 +6,17 @@
   "country": "Germany",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 20.25,
+  "baseline_avg": 20.17,
   "current_count": 56,
-  "deviation_pct": 176.5,
-  "days_since_last_cve": 1,
-  "std_dev": 15.88,
-  "threshold_low": 10.12,
-  "threshold_high": 50.62,
+  "deviation_pct": 177.7,
+  "days_since_last_cve": 2,
+  "std_dev": 16.26,
+  "threshold_low": 10.08,
+  "threshold_high": 50.42,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 7,
+      "count": 6,
       "is_current": false
     },
     {

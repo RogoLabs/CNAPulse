@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://lists.security.metacpan.org/cve-announce/",
   "country": "Canada",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 35.25,
   "current_count": 66,
   "deviation_pct": 87.2,

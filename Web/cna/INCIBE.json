@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://www.incibe.es/incibe-cert/alerta-temprana/vulnerabilidades/avisos-cna",
   "country": "Spain",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 26.33,
+  "status": "Growth",
+  "baseline_avg": 28.55,
   "current_count": 69,
-  "deviation_pct": 162.0,
+  "deviation_pct": 141.7,
   "days_since_last_cve": 0,
-  "std_dev": 17.58,
-  "threshold_low": 13.17,
-  "threshold_high": 65.83,
+  "std_dev": 16.45,
+  "threshold_low": 14.27,
+  "threshold_high": 71.36,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 21,
+      "count": 19,
       "is_current": false
     },
     {

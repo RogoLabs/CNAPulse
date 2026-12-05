@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://www.autodesk.com/trust/security-advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 6.27,
   "current_count": 27,
   "deviation_pct": 330.4,
