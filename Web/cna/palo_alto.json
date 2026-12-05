@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://securityadvisories.paloaltonetworks.com/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 10.0,
   "current_count": 9,
   "deviation_pct": -10.0,

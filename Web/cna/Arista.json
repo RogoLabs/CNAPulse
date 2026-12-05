@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.arista.com/en/support/advisories-notices",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 15.5,
-  "current_count": 26,
-  "deviation_pct": 67.7,
-  "days_since_last_cve": 24,
+  "current_count": 34,
+  "deviation_pct": 119.4,
+  "days_since_last_cve": 0,
   "std_dev": 17.72,
   "threshold_low": 7.75,
   "threshold_high": 38.75,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 26,
+      "count": 34,
       "is_current": true
     }
   ]
