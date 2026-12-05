@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://advisory.checkmarx.net/",
   "country": "Israel",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 4.0,
-  "current_count": 13,
-  "deviation_pct": 225.0,
-  "days_since_last_cve": 22,
-  "std_dev": 4.36,
-  "threshold_low": 2.0,
-  "threshold_high": 10.0,
+  "status": "Normal",
+  "baseline_avg": 5.33,
+  "current_count": 9,
+  "deviation_pct": 68.8,
+  "days_since_last_cve": 23,
+  "std_dev": 6.66,
+  "threshold_low": 2.67,
+  "threshold_high": 13.33,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 13,
+      "count": 9,
       "is_current": true
     }
   ]
