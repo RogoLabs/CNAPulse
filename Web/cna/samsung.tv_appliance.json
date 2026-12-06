@@ -6,13 +6,13 @@
   "country": "South Korea",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 8.5,
+  "baseline_avg": 7.56,
   "current_count": 8,
-  "deviation_pct": -5.9,
+  "deviation_pct": 5.9,
   "days_since_last_cve": 10,
-  "std_dev": 6.72,
-  "threshold_low": 4.25,
-  "threshold_high": 21.25,
+  "std_dev": 6.69,
+  "threshold_low": 3.78,
+  "threshold_high": 18.89,
   "timeline_13months": [
     {
       "month": "Days 390-360",

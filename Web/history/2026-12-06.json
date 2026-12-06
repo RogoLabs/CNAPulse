@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T02:06:53.684803",
+  "total_cnas": 609,
+  "cnas_growth": 109,
+  "cnas_normal": 116,
+  "cnas_declining": 208,
+  "cnas_inactive": 176,
+  "top_growth": [
+    {
+      "cna_name": "Linaro",
+      "current_count": 9,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Illumio",
+      "current_count": 2,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Nitro",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Opera",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "openEuler",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "AISLE",
+      "current_count": 74,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 14,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airoha",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "NEC",
+      "current_count": 3,
+      "deviation_pct": 5.9
+    },
+    {
+      "cna_name": "TV",
+      "current_count": 6,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "huawei",
+      "current_count": 15,
+      "deviation_pct": -18.5
+    },
+    {
+      "cna_name": "Silabs",
+      "current_count": 3,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "Zoom",
+      "current_count": 2,
+      "deviation_pct": -52.9
+    },
+    {
+      "cna_name": "icscert",
+      "current_count": 22,
+      "deviation_pct": -54.5
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -59.6
+    },
+    {
+      "cna_name": "Kaspersky",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "Hackrate",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    }
+  ]
+}
