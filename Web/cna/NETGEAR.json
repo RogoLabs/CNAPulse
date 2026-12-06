@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://www.netgear.com/about/security/",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 7.57,
+  "status": "Normal",
+  "baseline_avg": 7.0,
   "current_count": 2,
-  "deviation_pct": -73.6,
-  "days_since_last_cve": 25,
-  "std_dev": 4.65,
-  "threshold_low": 3.79,
-  "threshold_high": 18.93,
+  "deviation_pct": -71.4,
+  "days_since_last_cve": 26,
+  "std_dev": 4.97,
+  "threshold_low": 3.5,
+  "threshold_high": 17.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 4,
+      "count": 0,
       "is_current": false
     },
     {

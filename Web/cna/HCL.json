@@ -6,13 +6,13 @@
   "country": "India",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 22.58,
-  "current_count": 51,
-  "deviation_pct": 125.8,
+  "baseline_avg": 24.42,
+  "current_count": 29,
+  "deviation_pct": 18.8,
   "days_since_last_cve": 3,
-  "std_dev": 16.17,
-  "threshold_low": 11.29,
-  "threshold_high": 56.46,
+  "std_dev": 16.33,
+  "threshold_low": 12.21,
+  "threshold_high": 61.04,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 51,
+      "count": 29,
       "is_current": true
     }
   ]

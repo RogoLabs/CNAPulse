@@ -6,13 +6,13 @@
   "country": "Greece",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 7.2,
-  "current_count": 61,
-  "deviation_pct": 747.2,
+  "baseline_avg": 7.3,
+  "current_count": 60,
+  "deviation_pct": 721.9,
   "days_since_last_cve": 5,
-  "std_dev": 5.59,
-  "threshold_low": 3.6,
-  "threshold_high": 18.0,
+  "std_dev": 5.62,
+  "threshold_low": 3.65,
+  "threshold_high": 18.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 61,
+      "count": 60,
       "is_current": true
     }
   ]

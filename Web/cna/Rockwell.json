@@ -6,17 +6,17 @@
   "country": "USA",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 10.0,
+  "baseline_avg": 9.29,
   "current_count": 0,
   "deviation_pct": -100.0,
-  "days_since_last_cve": 53,
-  "std_dev": 7.21,
-  "threshold_low": 5.0,
-  "threshold_high": 25.0,
+  "days_since_last_cve": 54,
+  "std_dev": 7.67,
+  "threshold_low": 4.64,
+  "threshold_high": 23.21,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 6,
+      "count": 1,
       "is_current": false
     },
     {
