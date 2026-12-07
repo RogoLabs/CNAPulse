@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.ibm.com/support/pages/bulletin/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 133.33,
-  "current_count": 421,
-  "deviation_pct": 215.7,
+  "status": "Normal",
+  "baseline_avg": 150.75,
+  "current_count": 212,
+  "deviation_pct": 40.6,
   "days_since_last_cve": 3,
-  "std_dev": 142.0,
-  "threshold_low": 66.67,
-  "threshold_high": 333.33,
+  "std_dev": 172.28,
+  "threshold_low": 75.38,
+  "threshold_high": 376.88,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 421,
+      "count": 212,
       "is_current": true
     }
   ]
