@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://support.lenovo.com/us/en/product_security/home",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 7.2,
+  "status": "Growth",
+  "baseline_avg": 7.44,
   "current_count": 10,
-  "deviation_pct": 38.9,
-  "days_since_last_cve": 25,
-  "std_dev": 2.62,
-  "threshold_low": 3.6,
-  "threshold_high": 18.0,
+  "deviation_pct": 34.3,
+  "days_since_last_cve": 26,
+  "std_dev": 2.79,
+  "threshold_low": 3.72,
+  "threshold_high": 18.61,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 5,
+      "count": 0,
       "is_current": false
     },
     {
