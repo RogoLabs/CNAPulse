@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.ami.com/security-center/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 2.33,
-  "current_count": 4,
-  "deviation_pct": 71.4,
-  "days_since_last_cve": 27,
+  "current_count": 7,
+  "deviation_pct": 200.0,
+  "days_since_last_cve": 0,
   "std_dev": 2.31,
   "threshold_low": 1.17,
   "threshold_high": 5.83,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 4,
+      "count": 7,
       "is_current": true
     }
   ]
