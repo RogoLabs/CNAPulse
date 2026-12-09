@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://security.nozominetworks.com/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 9.22,
-  "current_count": 2,
-  "deviation_pct": -78.3,
-  "days_since_last_cve": 5,
-  "std_dev": 7.12,
-  "threshold_low": 4.61,
-  "threshold_high": 23.06,
+  "status": "Growth",
+  "baseline_avg": 8.3,
+  "current_count": 17,
+  "deviation_pct": 104.8,
+  "days_since_last_cve": 0,
+  "std_dev": 6.98,
+  "threshold_low": 4.15,
+  "threshold_high": 20.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 2,
+      "count": 17,
       "is_current": true
     }
   ]

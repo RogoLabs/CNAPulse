@@ -1,20 +1,30 @@
 {
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T03:19:52.550117",
+  "generated_at": "2026-12-09T20:03:53.566317",
   "total_cnas": 616,
   "cnas_growth": 124,
-  "cnas_normal": 111,
-  "cnas_declining": 203,
-  "cnas_inactive": 178,
+  "cnas_normal": 115,
+  "cnas_declining": 200,
+  "cnas_inactive": 177,
   "top_growth": [
     {
-      "cna_name": "Stryker",
+      "cna_name": "XWiki",
+      "current_count": 7,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Opera",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "OS-S",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XWiki",
-      "current_count": 5,
+      "cna_name": "Zenitel",
+      "current_count": 11,
       "deviation_pct": 999999.0
     },
     {
@@ -23,61 +33,46 @@
       "deviation_pct": 999999.0
     },
     {
+      "cna_name": "AISLE",
+      "current_count": 86,
+      "deviation_pct": 999999.0
+    },
+    {
       "cna_name": "KSAcademy",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pydantic",
-      "current_count": 16,
+      "cna_name": "Nitro",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "gnutls",
+      "cna_name": "Uniview",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
       "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Symfony",
-      "current_count": 46,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "SDC",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Circutor",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Illumio",
-      "current_count": 2,
       "deviation_pct": 999999.0
     }
   ],
   "top_declining": [
-    {
-      "cna_name": "NEC",
-      "current_count": 3,
-      "deviation_pct": 5.9
-    },
     {
       "cna_name": "kubernetes",
       "current_count": 2,
       "deviation_pct": 0.0
     },
     {
-      "cna_name": "Silabs",
-      "current_count": 3,
-      "deviation_pct": -40.0
+      "cna_name": "palo_alto",
+      "current_count": 9,
+      "deviation_pct": -23.6
     },
     {
       "cna_name": "NCSC-FI",
       "current_count": 2,
-      "deviation_pct": -40.0
+      "deviation_pct": -30.0
     },
     {
       "cna_name": "icscert",
@@ -106,6 +101,11 @@
     },
     {
       "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "Kaspersky",
       "current_count": 1,
       "deviation_pct": -63.6
     }
