@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://helpx.adobe.com/security.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 106.45,
-  "current_count": 228,
-  "deviation_pct": 114.2,
+  "current_count": 355,
+  "deviation_pct": 233.5,
   "days_since_last_cve": 0,
-  "std_dev": 78.84,
+  "std_dev": 75.66,
   "threshold_low": 53.23,
   "threshold_high": 266.14,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 228,
+      "count": 355,
       "is_current": true
     }
   ]

@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T03:19:52.550117",
+  "total_cnas": 616,
+  "cnas_growth": 124,
+  "cnas_normal": 111,
+  "cnas_declining": 203,
+  "cnas_inactive": 178,
+  "top_growth": [
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 5,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "openEuler",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 16,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "gnutls",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "SDC",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Illumio",
+      "current_count": 2,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "NEC",
+      "current_count": 3,
+      "deviation_pct": 5.9
+    },
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "Silabs",
+      "current_count": 3,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "icscert",
+      "current_count": 22,
+      "deviation_pct": -54.5
+    },
+    {
+      "cna_name": "hikvision",
+      "current_count": 2,
+      "deviation_pct": -54.5
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "schneider",
+      "current_count": 2,
+      "deviation_pct": -57.1
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -59.6
+    },
+    {
+      "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    }
+  ]
+}

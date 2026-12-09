@@ -6,13 +6,13 @@
   "country": "Germany",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 22.89,
+  "baseline_avg": 20.6,
   "current_count": 78,
-  "deviation_pct": 240.8,
+  "deviation_pct": 278.6,
   "days_since_last_cve": 0,
-  "std_dev": 16.8,
-  "threshold_low": 11.44,
-  "threshold_high": 57.22,
+  "std_dev": 12.94,
+  "threshold_low": 10.3,
+  "threshold_high": 51.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
