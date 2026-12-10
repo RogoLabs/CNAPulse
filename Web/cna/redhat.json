@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://access.redhat.com/security/security-updates/#/security-advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 117.5,
-  "current_count": 267,
-  "deviation_pct": 127.2,
+  "status": "Growth",
+  "baseline_avg": 117.67,
+  "current_count": 311,
+  "deviation_pct": 164.3,
   "days_since_last_cve": 0,
-  "std_dev": 96.66,
-  "threshold_low": 58.75,
-  "threshold_high": 293.75,
+  "std_dev": 96.63,
+  "threshold_low": 58.83,
+  "threshold_high": 294.17,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 267,
+      "count": 311,
       "is_current": true
     }
   ]

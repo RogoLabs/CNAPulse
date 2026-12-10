@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:14:26.203477",
+  "total_cnas": 616,
+  "cnas_growth": 125,
+  "cnas_normal": 114,
+  "cnas_declining": 201,
+  "cnas_inactive": 176,
+  "top_growth": [
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Linaro",
+      "current_count": 9,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Westell",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 7,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 19,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Nitro",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -30.0
+    },
+    {
+      "cna_name": "LY-Corporation",
+      "current_count": 2,
+      "deviation_pct": -47.8
+    },
+    {
+      "cna_name": "icscert",
+      "current_count": 22,
+      "deviation_pct": -53.8
+    },
+    {
+      "cna_name": "hikvision",
+      "current_count": 2,
+      "deviation_pct": -54.5
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "schneider",
+      "current_count": 2,
+      "deviation_pct": -57.1
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -59.6
+    },
+    {
+      "cna_name": "Google",
+      "current_count": 2,
+      "deviation_pct": -60.8
+    },
+    {
+      "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    }
+  ]
+}

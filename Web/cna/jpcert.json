@@ -6,13 +6,13 @@
   "country": "Japan",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 27.75,
-  "current_count": 37,
-  "deviation_pct": 33.3,
+  "baseline_avg": 27.83,
+  "current_count": 36,
+  "deviation_pct": 29.3,
   "days_since_last_cve": 1,
-  "std_dev": 16.02,
-  "threshold_low": 13.88,
-  "threshold_high": 69.38,
+  "std_dev": 16.05,
+  "threshold_low": 13.92,
+  "threshold_high": 69.58,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 37,
+      "count": 36,
       "is_current": true
     }
   ]

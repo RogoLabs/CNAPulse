@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://url.sap/sapsecuritypatchday",
   "country": "Germany",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 20.6,
-  "current_count": 78,
-  "deviation_pct": 278.6,
-  "days_since_last_cve": 1,
-  "std_dev": 13.2,
-  "threshold_low": 10.3,
-  "threshold_high": 51.5,
+  "status": "Normal",
+  "baseline_avg": 22.55,
+  "current_count": 36,
+  "deviation_pct": 59.7,
+  "days_since_last_cve": 2,
+  "std_dev": 17.86,
+  "threshold_low": 11.27,
+  "threshold_high": 56.36,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 78,
+      "count": 36,
       "is_current": true
     }
   ]

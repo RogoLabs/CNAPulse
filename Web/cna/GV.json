@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.geovision.com.tw/cyber_security.php",
   "country": "Taiwan",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 12.0,
-  "current_count": 9,
-  "deviation_pct": -25.0,
-  "days_since_last_cve": 9,
-  "std_dev": 13.39,
-  "threshold_low": 6.0,
-  "threshold_high": 30.0,
+  "status": "Declining",
+  "baseline_avg": 13.0,
+  "current_count": 2,
+  "deviation_pct": -84.6,
+  "days_since_last_cve": 10,
+  "std_dev": 12.86,
+  "threshold_low": 6.5,
+  "threshold_high": 32.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 9,
+      "count": 2,
       "is_current": true
     }
   ]

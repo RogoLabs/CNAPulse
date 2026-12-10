@@ -6,13 +6,13 @@
   "country": "USA",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 28.6,
+  "baseline_avg": 26.0,
   "current_count": 142,
-  "deviation_pct": 396.5,
+  "deviation_pct": 446.2,
   "days_since_last_cve": 1,
-  "std_dev": 33.6,
-  "threshold_low": 14.3,
-  "threshold_high": 71.5,
+  "std_dev": 33.29,
+  "threshold_low": 13.0,
+  "threshold_high": 65.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
