@@ -6,13 +6,13 @@
   "country": "South Korea",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 7.67,
-  "current_count": 7,
-  "deviation_pct": -8.7,
-  "days_since_last_cve": 15,
-  "std_dev": 4.97,
-  "threshold_low": 3.83,
-  "threshold_high": 19.17,
+  "baseline_avg": 7.78,
+  "current_count": 6,
+  "deviation_pct": -22.9,
+  "days_since_last_cve": 16,
+  "std_dev": 4.84,
+  "threshold_low": 3.89,
+  "threshold_high": 19.44,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -31,7 +31,7 @@
     },
     {
       "month": "Days 300-270",
-      "count": 3,
+      "count": 0,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 7,
+      "count": 6,
       "is_current": true
     }
   ]

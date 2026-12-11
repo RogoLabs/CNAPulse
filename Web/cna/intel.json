@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.intel.com/content/www/us/en/security-center/default.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 28.4,
-  "current_count": 103,
-  "deviation_pct": 262.7,
-  "days_since_last_cve": 29,
-  "std_dev": 27.2,
-  "threshold_low": 14.2,
-  "threshold_high": 71.0,
+  "status": "Declining",
+  "baseline_avg": 40.83,
+  "current_count": 0,
+  "deviation_pct": -100.0,
+  "days_since_last_cve": 30,
+  "std_dev": 38.98,
+  "threshold_low": 20.42,
+  "threshold_high": 102.08,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -31,7 +31,7 @@
     },
     {
       "month": "Days 300-270",
-      "count": 35,
+      "count": 10,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 103,
+      "count": 0,
       "is_current": true
     }
   ]

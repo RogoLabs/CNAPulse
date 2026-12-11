@@ -9,14 +9,14 @@
   "baseline_avg": 8.3,
   "current_count": 17,
   "deviation_pct": 104.8,
-  "days_since_last_cve": 0,
+  "days_since_last_cve": 1,
   "std_dev": 6.98,
   "threshold_low": 4.15,
   "threshold_high": 20.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 3,
+      "count": 4,
       "is_current": false
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "month": "Days 300-270",
-      "count": 10,
+      "count": 4,
       "is_current": false
     },
     {

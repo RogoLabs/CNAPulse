@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://www.cisa.gov/news-events/cybersecurity-advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 15.36,
-  "current_count": 29,
-  "deviation_pct": 88.8,
-  "days_since_last_cve": 1,
-  "std_dev": 22.95,
-  "threshold_low": 7.68,
-  "threshold_high": 38.41,
+  "status": "Normal",
+  "baseline_avg": 16.0,
+  "current_count": 22,
+  "deviation_pct": 37.5,
+  "days_since_last_cve": 2,
+  "std_dev": 22.73,
+  "threshold_low": 8.0,
+  "threshold_high": 40.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 1,
+      "count": 7,
       "is_current": false
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "month": "Days 300-270",
-      "count": 0,
+      "count": 19,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 29,
+      "count": 22,
       "is_current": true
     }
   ]

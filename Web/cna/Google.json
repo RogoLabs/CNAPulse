@@ -5,10 +5,10 @@
   "cna_advisory_url": "https://cloud.google.com/support/bulletins",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 5.1,
-  "current_count": 2,
-  "deviation_pct": -60.8,
+  "current_count": 3,
+  "deviation_pct": -41.2,
   "days_since_last_cve": 0,
   "std_dev": 3.35,
   "threshold_low": 2.55,
@@ -16,7 +16,7 @@
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "month": "Days 300-270",
-      "count": 4,
+      "count": 1,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 2,
+      "count": 3,
       "is_current": true
     }
   ]

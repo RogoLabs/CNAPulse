@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T05:25:00.260954",
+  "total_cnas": 616,
+  "cnas_growth": 124,
+  "cnas_normal": 116,
+  "cnas_declining": 202,
+  "cnas_inactive": 174,
+  "top_growth": [
+    {
+      "cna_name": "Linaro",
+      "current_count": 9,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "B.Braun",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Toshiba",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "AISLE",
+      "current_count": 92,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "openEuler",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Westell",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -30.0
+    },
+    {
+      "cna_name": "LY-Corporation",
+      "current_count": 2,
+      "deviation_pct": -47.8
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "schneider",
+      "current_count": 2,
+      "deviation_pct": -57.1
+    },
+    {
+      "cna_name": "Vaadin",
+      "current_count": 1,
+      "deviation_pct": -58.3
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -59.6
+    },
+    {
+      "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "Kaspersky",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "Hackrate",
+      "current_count": 1,
+      "deviation_pct": -66.7
+    }
+  ]
+}
