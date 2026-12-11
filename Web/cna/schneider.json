@@ -6,13 +6,13 @@
   "country": "France",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 4.67,
-  "current_count": 2,
-  "deviation_pct": -57.1,
-  "days_since_last_cve": 2,
-  "std_dev": 2.78,
-  "threshold_low": 2.33,
-  "threshold_high": 11.67,
+  "baseline_avg": 4.3,
+  "current_count": 1,
+  "deviation_pct": -76.7,
+  "days_since_last_cve": 3,
+  "std_dev": 2.67,
+  "threshold_low": 2.15,
+  "threshold_high": 10.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 2,
+      "count": 1,
       "is_current": true
     }
   ]

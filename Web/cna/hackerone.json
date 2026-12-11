@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://hackerone.com/hacktivity?querystring=&filter=type:hacker-published&order_direction=DESC&order_field=popular",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 24.67,
-  "current_count": 62,
-  "deviation_pct": 151.4,
-  "days_since_last_cve": 0,
-  "std_dev": 14.94,
-  "threshold_low": 12.33,
-  "threshold_high": 61.67,
+  "status": "Normal",
+  "baseline_avg": 25.83,
+  "current_count": 48,
+  "deviation_pct": 85.8,
+  "days_since_last_cve": 1,
+  "std_dev": 16.77,
+  "threshold_low": 12.92,
+  "threshold_high": 64.58,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 62,
+      "count": 48,
       "is_current": true
     }
   ]

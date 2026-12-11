@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://advisories.octopus.com/",
   "country": "Australia",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 2.38,
-  "current_count": 13,
-  "deviation_pct": 447.4,
+  "status": "Normal",
+  "baseline_avg": 2.75,
+  "current_count": 10,
+  "deviation_pct": 263.6,
   "days_since_last_cve": 4,
-  "std_dev": 2.0,
-  "threshold_low": 1.19,
-  "threshold_high": 5.94,
+  "std_dev": 2.71,
+  "threshold_low": 1.38,
+  "threshold_high": 6.88,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 13,
+      "count": 10,
       "is_current": true
     }
   ]
