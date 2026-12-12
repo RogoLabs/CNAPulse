@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T13:54:06.808602",
+  "total_cnas": 616,
+  "cnas_growth": 118,
+  "cnas_normal": 119,
+  "cnas_declining": 205,
+  "cnas_inactive": 174,
+  "top_growth": [
+    {
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "B.Braun",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 46,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Westell",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "gnutls",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -30.0
+    },
+    {
+      "cna_name": "LY-Corporation",
+      "current_count": 2,
+      "deviation_pct": -47.8
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -59.6
+    },
+    {
+      "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "Hackrate",
+      "current_count": 1,
+      "deviation_pct": -66.7
+    },
+    {
+      "cna_name": "securin",
+      "current_count": 4,
+      "deviation_pct": -67.1
+    },
+    {
+      "cna_name": "bosch",
+      "current_count": 1,
+      "deviation_pct": -69.2
+    },
+    {
+      "cna_name": "TPLink",
+      "current_count": 5,
+      "deviation_pct": -70.0
+    }
+  ]
+}

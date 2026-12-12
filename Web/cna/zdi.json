@@ -6,13 +6,13 @@
   "country": "Japan",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 33.55,
-  "current_count": 147,
-  "deviation_pct": 338.2,
+  "baseline_avg": 35.82,
+  "current_count": 122,
+  "deviation_pct": 240.6,
   "days_since_last_cve": 1,
-  "std_dev": 26.47,
-  "threshold_low": 16.77,
-  "threshold_high": 83.86,
+  "std_dev": 29.66,
+  "threshold_low": 17.91,
+  "threshold_high": 89.55,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -21,7 +21,7 @@
     },
     {
       "month": "Days 360-330",
-      "count": 87,
+      "count": 50,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 23,
+      "count": 22,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 22,
+      "count": 0,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 147,
+      "count": 122,
       "is_current": true
     }
   ]

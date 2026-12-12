@@ -6,13 +6,13 @@
   "country": "Taiwan",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 16.58,
+  "baseline_avg": 16.08,
   "current_count": 21,
-  "deviation_pct": 26.6,
-  "days_since_last_cve": 0,
-  "std_dev": 7.83,
-  "threshold_low": 8.29,
-  "threshold_high": 41.46,
+  "deviation_pct": 30.6,
+  "days_since_last_cve": 1,
+  "std_dev": 6.84,
+  "threshold_low": 8.04,
+  "threshold_high": 40.21,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -21,7 +21,7 @@
     },
     {
       "month": "Days 360-330",
-      "count": 18,
+      "count": 27,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 13,
+      "count": 18,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 18,
+      "count": 12,
       "is_current": false
     },
     {

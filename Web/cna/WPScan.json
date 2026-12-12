@@ -6,13 +6,13 @@
   "country": "France",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 191.25,
-  "current_count": 302,
-  "deviation_pct": 57.9,
+  "baseline_avg": 192.92,
+  "current_count": 285,
+  "deviation_pct": 47.7,
   "days_since_last_cve": 0,
-  "std_dev": 244.83,
-  "threshold_low": 95.62,
-  "threshold_high": 478.12,
+  "std_dev": 247.04,
+  "threshold_low": 96.46,
+  "threshold_high": 482.29,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -21,7 +21,7 @@
     },
     {
       "month": "Days 360-330",
-      "count": 27,
+      "count": 18,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 22,
+      "count": 15,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 15,
+      "count": 14,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 302,
+      "count": 285,
       "is_current": true
     }
   ]

@@ -6,13 +6,13 @@
   "country": "Finland",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 4.62,
-  "current_count": 13,
-  "deviation_pct": 181.1,
-  "days_since_last_cve": 0,
-  "std_dev": 6.52,
-  "threshold_low": 2.31,
-  "threshold_high": 11.56,
+  "baseline_avg": 5.0,
+  "current_count": 10,
+  "deviation_pct": 100.0,
+  "days_since_last_cve": 1,
+  "std_dev": 7.54,
+  "threshold_low": 2.5,
+  "threshold_high": 12.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -21,7 +21,7 @@
     },
     {
       "month": "Days 360-330",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 0,
+      "count": 1,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 1,
+      "count": 2,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 13,
+      "count": 10,
       "is_current": true
     }
   ]

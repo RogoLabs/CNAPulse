@@ -21,7 +21,7 @@
     },
     {
       "month": "Days 360-330",
-      "count": 65,
+      "count": 125,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 97,
+      "count": 181,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 181,
+      "count": 161,
       "is_current": false
     },
     {
