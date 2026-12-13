@@ -6,22 +6,22 @@
   "country": "",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 5.83,
-  "current_count": 11,
-  "deviation_pct": 88.6,
-  "days_since_last_cve": 0,
-  "std_dev": 6.68,
-  "threshold_low": 2.92,
-  "threshold_high": 14.58,
+  "baseline_avg": 5.12,
+  "current_count": 9,
+  "deviation_pct": 75.6,
+  "days_since_last_cve": 2,
+  "std_dev": 7.57,
+  "threshold_low": 2.56,
+  "threshold_high": 12.81,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 0,
+      "count": 1,
       "is_current": false
     },
     {
       "month": "Days 360-330",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {
@@ -36,22 +36,22 @@
     },
     {
       "month": "Days 270-240",
-      "count": 0,
-      "is_current": false
-    },
-    {
-      "month": "Days 240-210",
       "count": 1,
       "is_current": false
     },
     {
-      "month": "Days 210-180",
+      "month": "Days 240-210",
       "count": 2,
       "is_current": false
     },
     {
-      "month": "Days 180-150",
+      "month": "Days 210-180",
       "count": 0,
+      "is_current": false
+    },
+    {
+      "month": "Days 180-150",
+      "count": 4,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 11,
+      "count": 9,
       "is_current": true
     }
   ]

@@ -6,13 +6,13 @@
   "country": "Türkiye",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 37.36,
-  "current_count": 41,
-  "deviation_pct": 9.7,
-  "days_since_last_cve": 1,
-  "std_dev": 17.46,
-  "threshold_low": 18.68,
-  "threshold_high": 93.41,
+  "baseline_avg": 37.55,
+  "current_count": 39,
+  "deviation_pct": 3.9,
+  "days_since_last_cve": 2,
+  "std_dev": 18.18,
+  "threshold_low": 18.77,
+  "threshold_high": 93.86,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 41,
+      "count": 39,
       "is_current": true
     }
   ]

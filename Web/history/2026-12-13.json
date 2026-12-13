@@ -1,14 +1,39 @@
 {
   "date": "2026-12-13",
-  "generated_at": "2026-12-13T05:52:34.335146",
-  "total_cnas": 616,
-  "cnas_growth": 114,
-  "cnas_normal": 119,
-  "cnas_declining": 209,
-  "cnas_inactive": 174,
+  "generated_at": "2026-12-13T20:59:01.267173",
+  "total_cnas": 620,
+  "cnas_growth": 91,
+  "cnas_normal": 131,
+  "cnas_declining": 220,
+  "cnas_inactive": 178,
   "top_growth": [
     {
+      "cna_name": "Pydantic",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "avaya",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
       "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Toshiba",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -18,96 +43,71 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "KSAcademy",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pointsharp",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
       "cna_name": "Airlock",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "avaya",
+      "cna_name": "XONA",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Zenitel",
-      "current_count": 11,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Linaro",
-      "current_count": 9,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Toshiba",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "obdev",
+      "cna_name": "iManage",
       "current_count": 3,
       "deviation_pct": 999999.0
     }
   ],
   "top_declining": [
     {
+      "cna_name": "Google_Devices",
+      "current_count": 57,
+      "deviation_pct": 48.7
+    },
+    {
+      "cna_name": "airbus",
+      "current_count": 3,
+      "deviation_pct": 12.5
+    },
+    {
       "cna_name": "kubernetes",
       "current_count": 2,
       "deviation_pct": 0.0
     },
     {
-      "cna_name": "NCSC-FI",
-      "current_count": 2,
-      "deviation_pct": -30.0
-    },
-    {
-      "cna_name": "ConnectWise",
+      "cna_name": "netapp",
       "current_count": 1,
-      "deviation_pct": -30.0
+      "deviation_pct": -33.3
     },
     {
-      "cna_name": "LY-Corporation",
+      "cna_name": "netgear",
+      "current_count": 4,
+      "deviation_pct": -37.3
+    },
+    {
+      "cna_name": "HashiCorp",
+      "current_count": 4,
+      "deviation_pct": -37.5
+    },
+    {
+      "cna_name": "Netskope",
+      "current_count": 1,
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "OpenVPN",
       "current_count": 2,
-      "deviation_pct": -47.8
+      "deviation_pct": -47.1
+    },
+    {
+      "cna_name": "PSF",
+      "current_count": 3,
+      "deviation_pct": -47.6
     },
     {
       "cna_name": "XEN",
       "current_count": 3,
       "deviation_pct": -53.8
-    },
-    {
-      "cna_name": "Foxit",
-      "current_count": 5,
-      "deviation_pct": -55.9
-    },
-    {
-      "cna_name": "FSI",
-      "current_count": 1,
-      "deviation_pct": -63.6
-    },
-    {
-      "cna_name": "AMD",
-      "current_count": 5,
-      "deviation_pct": -66.3
-    },
-    {
-      "cna_name": "Hackrate",
-      "current_count": 1,
-      "deviation_pct": -66.7
-    },
-    {
-      "cna_name": "bosch",
-      "current_count": 1,
-      "deviation_pct": -69.2
     }
   ]
 }
