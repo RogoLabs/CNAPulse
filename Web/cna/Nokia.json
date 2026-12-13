@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.nokia.com/about-us/security-and-privacy/product-security-advisory/",
   "country": "Finland",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 2.67,
+  "status": "Growth",
+  "baseline_avg": 2.29,
   "current_count": 12,
-  "deviation_pct": 350.0,
+  "deviation_pct": 425.0,
   "days_since_last_cve": 5,
-  "std_dev": 1.37,
-  "threshold_low": 1.33,
-  "threshold_high": 6.67,
+  "std_dev": 1.11,
+  "threshold_low": 1.14,
+  "threshold_high": 5.71,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -26,7 +26,7 @@
     },
     {
       "month": "Days 330-300",
-      "count": 1,
+      "count": 2,
       "is_current": false
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "month": "Days 210-180",
-      "count": 0,
+      "count": 5,
       "is_current": false
     },
     {
       "month": "Days 180-150",
-      "count": 5,
+      "count": 0,
       "is_current": false
     },
     {

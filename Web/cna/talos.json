@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://talosintelligence.com/vulnerability_reports",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 14.3,
+  "status": "Declining",
+  "baseline_avg": 13.5,
   "current_count": 2,
-  "deviation_pct": -86.0,
-  "days_since_last_cve": 25,
-  "std_dev": 15.99,
-  "threshold_low": 7.15,
-  "threshold_high": 35.75,
+  "deviation_pct": -85.2,
+  "days_since_last_cve": 26,
+  "std_dev": 14.97,
+  "threshold_low": 6.75,
+  "threshold_high": 33.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -26,7 +26,7 @@
     },
     {
       "month": "Days 330-300",
-      "count": 30,
+      "count": 1,
       "is_current": false
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "month": "Days 210-180",
-      "count": 5,
+      "count": 1,
       "is_current": false
     },
     {
       "month": "Days 180-150",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {

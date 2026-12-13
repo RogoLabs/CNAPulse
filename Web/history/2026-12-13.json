@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T05:52:34.335146",
+  "total_cnas": 616,
+  "cnas_growth": 114,
+  "cnas_normal": 119,
+  "cnas_declining": 209,
+  "cnas_inactive": 174,
+  "top_growth": [
+    {
+      "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 10,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "avaya",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Zenitel",
+      "current_count": 11,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Linaro",
+      "current_count": 9,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Toshiba",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": 0.0
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -30.0
+    },
+    {
+      "cna_name": "ConnectWise",
+      "current_count": 1,
+      "deviation_pct": -30.0
+    },
+    {
+      "cna_name": "LY-Corporation",
+      "current_count": 2,
+      "deviation_pct": -47.8
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -53.8
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "FSI",
+      "current_count": 1,
+      "deviation_pct": -63.6
+    },
+    {
+      "cna_name": "AMD",
+      "current_count": 5,
+      "deviation_pct": -66.3
+    },
+    {
+      "cna_name": "Hackrate",
+      "current_count": 1,
+      "deviation_pct": -66.7
+    },
+    {
+      "cna_name": "bosch",
+      "current_count": 1,
+      "deviation_pct": -69.2
+    }
+  ]
+}

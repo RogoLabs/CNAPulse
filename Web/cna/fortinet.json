@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.fortiguard.com/psirt",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 21.42,
   "current_count": 19,
   "deviation_pct": -11.3,
-  "days_since_last_cve": 1,
-  "std_dev": 29.96,
+  "days_since_last_cve": 2,
+  "std_dev": 26.49,
   "threshold_low": 10.71,
   "threshold_high": 53.54,
   "timeline_13months": [
@@ -26,7 +26,7 @@
     },
     {
       "month": "Days 330-300",
-      "count": 7,
+      "count": 9,
       "is_current": false
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "month": "Days 210-180",
-      "count": 11,
+      "count": 3,
       "is_current": false
     },
     {
       "month": "Days 180-150",
-      "count": 3,
+      "count": 12,
       "is_current": false
     },
     {

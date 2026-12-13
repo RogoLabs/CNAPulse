@@ -6,13 +6,13 @@
   "country": "Canada",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 13.7,
-  "current_count": 103,
-  "deviation_pct": 651.8,
-  "days_since_last_cve": 0,
-  "std_dev": 14.7,
-  "threshold_low": 6.85,
-  "threshold_high": 34.25,
+  "baseline_avg": 18.9,
+  "current_count": 51,
+  "deviation_pct": 169.8,
+  "days_since_last_cve": 1,
+  "std_dev": 28.32,
+  "threshold_low": 9.45,
+  "threshold_high": 47.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -26,7 +26,7 @@
     },
     {
       "month": "Days 330-300",
-      "count": 0,
+      "count": 9,
       "is_current": false
     },
     {
@@ -46,12 +46,12 @@
     },
     {
       "month": "Days 210-180",
-      "count": 24,
+      "count": 9,
       "is_current": false
     },
     {
       "month": "Days 180-150",
-      "count": 9,
+      "count": 8,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 103,
+      "count": 51,
       "is_current": true
     }
   ]
