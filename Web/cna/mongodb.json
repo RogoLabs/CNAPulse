@@ -9,7 +9,7 @@
   "baseline_avg": 27.09,
   "current_count": 84,
   "deviation_pct": 210.1,
-  "days_since_last_cve": 2,
+  "days_since_last_cve": 3,
   "std_dev": 28.33,
   "threshold_low": 13.55,
   "threshold_high": 67.73,
@@ -56,7 +56,7 @@
     },
     {
       "month": "Days 150-120",
-      "count": 26,
+      "count": 55,
       "is_current": false
     },
     {

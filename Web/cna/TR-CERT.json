@@ -10,7 +10,7 @@
   "current_count": 39,
   "deviation_pct": 3.9,
   "days_since_last_cve": 2,
-  "std_dev": 18.18,
+  "std_dev": 18.21,
   "threshold_low": 18.77,
   "threshold_high": 93.86,
   "timeline_13months": [
@@ -56,7 +56,7 @@
     },
     {
       "month": "Days 150-120",
-      "count": 68,
+      "count": 50,
       "is_current": false
     },
     {
