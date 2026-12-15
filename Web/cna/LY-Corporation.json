@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://line.github.io/security-advisory-blog/advisory",
   "country": "Japan",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Declining",
   "baseline_avg": 3.83,
   "current_count": 2,
   "deviation_pct": -47.8,
-  "days_since_last_cve": 24,
+  "days_since_last_cve": 25,
   "std_dev": 3.19,
   "threshold_low": 1.92,
   "threshold_high": 9.58,
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 3,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 0,
+      "count": 1,
       "is_current": false
     },
     {

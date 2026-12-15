@@ -6,13 +6,13 @@
   "country": "Switzerland",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 579.83,
-  "current_count": 958,
-  "deviation_pct": 65.2,
+  "baseline_avg": 580.0,
+  "current_count": 1079,
+  "deviation_pct": 86.0,
   "days_since_last_cve": 0,
-  "std_dev": 169.52,
-  "threshold_low": 289.92,
-  "threshold_high": 1449.58,
+  "std_dev": 163.49,
+  "threshold_low": 290.0,
+  "threshold_high": 1450.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 684,
+      "count": 916,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 916,
+      "count": 753,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 958,
+      "count": 1079,
       "is_current": true
     }
   ]

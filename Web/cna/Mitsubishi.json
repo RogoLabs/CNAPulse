@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.mitsubishielectric.com/psirt/vulnerability/index.html",
   "country": "Japan",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 2.71,
-  "current_count": 0,
-  "deviation_pct": -100.0,
-  "days_since_last_cve": 60,
-  "std_dev": 1.11,
-  "threshold_low": 1.36,
-  "threshold_high": 6.79,
+  "status": "Normal",
+  "baseline_avg": 2.38,
+  "current_count": 1,
+  "deviation_pct": -57.9,
+  "days_since_last_cve": 0,
+  "std_dev": 1.19,
+  "threshold_low": 1.19,
+  "threshold_high": 5.94,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 0,
+      "count": 1,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 1,
+      "count": 3,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 0,
+      "count": 1,
       "is_current": true
     }
   ]

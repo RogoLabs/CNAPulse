@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.siemens.com/global/en/products/services/cert.html#SiemensSecurityAdvisories",
   "country": "Germany",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 13.17,
   "current_count": 22,
   "deviation_pct": 67.1,
-  "days_since_last_cve": 5,
-  "std_dev": 8.35,
+  "days_since_last_cve": 6,
+  "std_dev": 8.44,
   "threshold_low": 6.58,
   "threshold_high": 32.92,
   "timeline_13months": [
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 18,
+      "count": 15,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 15,
+      "count": 34,
       "is_current": false
     },
     {

@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.openwall.com/lists/oss-security",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 125.75,
-  "current_count": 278,
-  "deviation_pct": 121.1,
-  "days_since_last_cve": 2,
-  "std_dev": 123.7,
+  "current_count": 320,
+  "deviation_pct": 154.5,
+  "days_since_last_cve": 0,
+  "std_dev": 122.15,
   "threshold_low": 62.88,
   "threshold_high": 314.38,
   "timeline_13months": [
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 168,
+      "count": 195,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 195,
+      "count": 349,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 278,
+      "count": 320,
       "is_current": true
     }
   ]

@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://support.apple.com/en-us/HT201222",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Growth",
   "baseline_avg": 105.83,
-  "current_count": 13,
-  "deviation_pct": -87.7,
-  "days_since_last_cve": 23,
-  "std_dev": 119.52,
+  "current_count": 345,
+  "deviation_pct": 226.0,
+  "days_since_last_cve": 0,
+  "std_dev": 119.57,
   "threshold_low": 52.92,
   "threshold_high": 264.58,
   "timeline_13months": [
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 44,
+      "count": 251,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 251,
+      "count": 375,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 13,
+      "count": 345,
       "is_current": true
     }
   ]

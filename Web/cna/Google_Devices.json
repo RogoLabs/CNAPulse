@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://support.google.com/product-documentation/topic/12974021?hl=en&ref_topic=10123615&sjid=5419128013624043298-NA",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Growth",
   "baseline_avg": 38.33,
   "current_count": 57,
   "deviation_pct": 48.7,
-  "days_since_last_cve": 6,
-  "std_dev": 55.36,
+  "days_since_last_cve": 7,
+  "std_dev": 54.48,
   "threshold_low": 19.17,
   "threshold_high": 95.83,
   "timeline_13months": [
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 3,
+      "count": 96,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 96,
+      "count": 6,
       "is_current": false
     },
     {

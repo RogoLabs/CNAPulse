@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.drupal.org/security",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 41.0,
   "current_count": 128,
   "deviation_pct": 212.2,
-  "days_since_last_cve": 4,
+  "days_since_last_cve": 5,
   "std_dev": 57.8,
   "threshold_low": 20.5,
   "threshold_high": 102.5,
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 17,
+      "count": 26,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 26,
+      "count": 178,
       "is_current": false
     },
     {

@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://psirt.bosch.com/security-advisories/",
   "country": "Germany",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 3.25,
-  "current_count": 1,
-  "deviation_pct": -69.2,
-  "days_since_last_cve": 27,
+  "current_count": 2,
+  "deviation_pct": -38.5,
+  "days_since_last_cve": 0,
   "std_dev": 1.71,
   "threshold_low": 1.62,
   "threshold_high": 8.12,
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 0,
+      "count": 5,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 5,
+      "count": 0,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 1,
+      "count": 2,
       "is_current": true
     }
   ]

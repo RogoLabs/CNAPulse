@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://vulnerability.circl.lu/search?assigner=CIRCL",
   "country": "Luxembourg",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 36.57,
-  "current_count": 144,
-  "deviation_pct": 293.8,
-  "days_since_last_cve": 1,
-  "std_dev": 28.29,
+  "current_count": 148,
+  "deviation_pct": 304.7,
+  "days_since_last_cve": 0,
+  "std_dev": 28.69,
   "threshold_low": 18.29,
   "threshold_high": 91.43,
   "timeline_13months": [
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 64,
+      "count": 92,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 92,
+      "count": 34,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 144,
+      "count": 148,
       "is_current": true
     }
   ]

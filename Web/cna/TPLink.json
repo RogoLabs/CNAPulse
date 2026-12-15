@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.tp-link.com/us/press/security-advisory/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 16.67,
+  "status": "Declining",
+  "baseline_avg": 16.58,
   "current_count": 5,
-  "deviation_pct": -70.0,
-  "days_since_last_cve": 3,
-  "std_dev": 12.64,
-  "threshold_low": 8.33,
-  "threshold_high": 41.67,
+  "deviation_pct": -69.8,
+  "days_since_last_cve": 4,
+  "std_dev": 12.7,
+  "threshold_low": 8.29,
+  "threshold_high": 41.46,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 38,
+      "count": 8,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 8,
+      "count": 28,
       "is_current": false
     },
     {

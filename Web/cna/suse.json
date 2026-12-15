@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.suse.com/support/update/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 13.64,
   "current_count": 13,
   "deviation_pct": -4.7,
-  "days_since_last_cve": 11,
+  "days_since_last_cve": 12,
   "std_dev": 11.96,
   "threshold_low": 6.82,
   "threshold_high": 34.09,
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 14,
+      "count": 39,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 39,
+      "count": 22,
       "is_current": false
     },
     {

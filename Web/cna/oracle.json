@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.oracle.com/security-alerts/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 461.56,
+  "status": "Declining",
+  "baseline_avg": 593.43,
   "current_count": 578,
-  "deviation_pct": 25.2,
-  "days_since_last_cve": 26,
-  "std_dev": 468.22,
-  "threshold_low": 230.78,
-  "threshold_high": 1153.89,
+  "deviation_pct": -2.6,
+  "days_since_last_cve": 27,
+  "std_dev": 623.77,
+  "threshold_low": 296.71,
+  "threshold_high": 1483.57,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 890,
+      "count": 634,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 634,
+      "count": 1078,
       "is_current": false
     },
     {

@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://github.com/harborist/advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 3.12,
   "current_count": 10,
   "deviation_pct": 220.0,
-  "days_since_last_cve": 2,
+  "days_since_last_cve": 3,
   "std_dev": 3.23,
   "threshold_low": 1.56,
   "threshold_high": 7.81,
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 2,
+      "count": 3,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 3,
+      "count": 5,
       "is_current": false
     },
     {

@@ -6,13 +6,13 @@
   "country": "Russia",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 3.0,
+  "baseline_avg": 3.67,
   "current_count": 0,
   "deviation_pct": -100.0,
-  "days_since_last_cve": 32,
-  "std_dev": 3.37,
-  "threshold_low": 1.5,
-  "threshold_high": 7.5,
+  "days_since_last_cve": 33,
+  "std_dev": 3.79,
+  "threshold_low": 1.83,
+  "threshold_high": 9.17,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -61,12 +61,12 @@
     },
     {
       "month": "Days 120-90",
-      "count": 8,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 0,
+      "count": 1,
       "is_current": false
     },
     {
