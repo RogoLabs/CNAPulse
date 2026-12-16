@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://psirt.global.sonicwall.com/vuln-list",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Growth",
   "baseline_avg": 5.56,
-  "current_count": 0,
-  "deviation_pct": -100.0,
-  "days_since_last_cve": 39,
+  "current_count": 3,
+  "deviation_pct": -46.0,
+  "days_since_last_cve": 0,
   "std_dev": 3.09,
   "threshold_low": 2.78,
   "threshold_high": 13.89,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 0,
+      "count": 3,
       "is_current": true
     }
   ]

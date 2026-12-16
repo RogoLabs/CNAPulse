@@ -1,30 +1,20 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:47:24.698645",
+  "generated_at": "2026-12-16T23:48:46.390936",
   "total_cnas": 621,
-  "cnas_growth": 114,
+  "cnas_growth": 116,
   "cnas_normal": 118,
-  "cnas_declining": 212,
-  "cnas_inactive": 177,
+  "cnas_declining": 211,
+  "cnas_inactive": 176,
   "top_growth": [
-    {
-      "cna_name": "Airlock",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "obdev",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Uniview",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
     {
       "cna_name": "Cyberwatch",
       "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "OS-S",
+      "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
@@ -33,18 +23,8 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "KSAcademy",
+      "cna_name": "Nitro",
       "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Circutor",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Solidigm",
-      "current_count": 4,
       "deviation_pct": 999999.0
     },
     {
@@ -53,7 +33,27 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
+      "cna_name": "XWiki",
+      "current_count": 26,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Solidigm",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Uniview",
       "current_count": 1,
       "deviation_pct": 999999.0
     }
@@ -65,9 +65,9 @@
       "deviation_pct": 23.7
     },
     {
-      "cna_name": "kubernetes",
-      "current_count": 2,
-      "deviation_pct": -14.3
+      "cna_name": "talos",
+      "current_count": 13,
+      "deviation_pct": -5.1
     },
     {
       "cna_name": "NCSC-FI",
@@ -100,14 +100,14 @@
       "deviation_pct": -58.3
     },
     {
+      "cna_name": "TPLink",
+      "current_count": 6,
+      "deviation_pct": -63.8
+    },
+    {
       "cna_name": "bosch",
       "current_count": 1,
       "deviation_pct": -64.3
-    },
-    {
-      "cna_name": "AMD",
-      "current_count": 5,
-      "deviation_pct": -66.3
     }
   ]
 }
