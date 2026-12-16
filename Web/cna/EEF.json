@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://cna.erlef.org/cves",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 39.7,
-  "current_count": 122,
-  "deviation_pct": 207.3,
+  "current_count": 124,
+  "deviation_pct": 212.3,
   "days_since_last_cve": 0,
-  "std_dev": 34.65,
+  "std_dev": 37.49,
   "threshold_low": 19.85,
   "threshold_high": 99.25,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 122,
+      "count": 124,
       "is_current": true
     }
   ]

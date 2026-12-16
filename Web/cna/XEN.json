@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://xenbits.xen.org/xsa/",
   "country": "UK",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 5.78,
-  "current_count": 3,
-  "deviation_pct": -48.1,
-  "days_since_last_cve": 12,
+  "current_count": 16,
+  "deviation_pct": 176.9,
+  "days_since_last_cve": 0,
   "std_dev": 5.59,
   "threshold_low": 2.89,
   "threshold_high": 14.44,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 3,
+      "count": 16,
       "is_current": true
     }
   ]

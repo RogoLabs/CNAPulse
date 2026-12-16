@@ -1,35 +1,35 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T05:39:21.576150",
+  "generated_at": "2026-12-16T16:47:24.698645",
   "total_cnas": 621,
-  "cnas_growth": 116,
-  "cnas_normal": 120,
-  "cnas_declining": 208,
+  "cnas_growth": 114,
+  "cnas_normal": 118,
+  "cnas_declining": 212,
   "cnas_inactive": 177,
   "top_growth": [
     {
-      "cna_name": "avaya",
+      "cna_name": "Airlock",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "iManage",
+      "cna_name": "obdev",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pointsharp",
+      "cna_name": "Uniview",
       "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
       "cna_name": "Pydantic",
       "current_count": 20,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Westell",
-      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
@@ -43,18 +43,18 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Stryker",
-      "current_count": 3,
+      "cna_name": "Solidigm",
+      "current_count": 4,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "obdev",
-      "current_count": 3,
+      "cna_name": "Pointsharp",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pentaho",
-      "current_count": 3,
+      "cna_name": "Toshiba",
+      "current_count": 1,
       "deviation_pct": 999999.0
     }
   ],
@@ -75,39 +75,39 @@
       "deviation_pct": -20.0
     },
     {
-      "cna_name": "LY-Corporation",
-      "current_count": 2,
-      "deviation_pct": -39.1
+      "cna_name": "imaginationtech",
+      "current_count": 3,
+      "deviation_pct": -36.5
     },
     {
-      "cna_name": "XEN",
+      "cna_name": "Octopus",
       "current_count": 3,
-      "deviation_pct": -48.1
+      "deviation_pct": -37.9
     },
     {
       "cna_name": "Foxit",
       "current_count": 5,
-      "deviation_pct": -55.9
+      "deviation_pct": -51.0
+    },
+    {
+      "cna_name": "HashiCorp",
+      "current_count": 3,
+      "deviation_pct": -57.1
+    },
+    {
+      "cna_name": "Document Fdn.",
+      "current_count": 4,
+      "deviation_pct": -58.3
+    },
+    {
+      "cna_name": "bosch",
+      "current_count": 1,
+      "deviation_pct": -64.3
     },
     {
       "cna_name": "AMD",
       "current_count": 5,
       "deviation_pct": -66.3
-    },
-    {
-      "cna_name": "Hackrate",
-      "current_count": 1,
-      "deviation_pct": -66.7
-    },
-    {
-      "cna_name": "TPLink",
-      "current_count": 5,
-      "deviation_pct": -69.8
-    },
-    {
-      "cna_name": "Grayback",
-      "current_count": 2,
-      "deviation_pct": -71.4
     }
   ]
 }

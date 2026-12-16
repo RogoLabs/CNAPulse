@@ -6,13 +6,13 @@
   "country": "Spain",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 25.92,
-  "current_count": 72,
-  "deviation_pct": 177.8,
+  "baseline_avg": 26.08,
+  "current_count": 71,
+  "deviation_pct": 172.2,
   "days_since_last_cve": 0,
-  "std_dev": 18.08,
-  "threshold_low": 12.96,
-  "threshold_high": 64.79,
+  "std_dev": 17.41,
+  "threshold_low": 13.04,
+  "threshold_high": 65.21,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 32,
+      "count": 34,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 72,
+      "count": 71,
       "is_current": true
     }
   ]
