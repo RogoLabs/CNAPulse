@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T05:39:21.576150",
+  "total_cnas": 621,
+  "cnas_growth": 116,
+  "cnas_normal": 120,
+  "cnas_declining": 208,
+  "cnas_inactive": 177,
+  "top_growth": [
+    {
+      "cna_name": "avaya",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "iManage",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Westell",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Circutor",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    }
+  ],
+  "top_declining": [
+    {
+      "cna_name": "oracle",
+      "current_count": 734,
+      "deviation_pct": 23.7
+    },
+    {
+      "cna_name": "kubernetes",
+      "current_count": 2,
+      "deviation_pct": -14.3
+    },
+    {
+      "cna_name": "NCSC-FI",
+      "current_count": 2,
+      "deviation_pct": -20.0
+    },
+    {
+      "cna_name": "LY-Corporation",
+      "current_count": 2,
+      "deviation_pct": -39.1
+    },
+    {
+      "cna_name": "XEN",
+      "current_count": 3,
+      "deviation_pct": -48.1
+    },
+    {
+      "cna_name": "Foxit",
+      "current_count": 5,
+      "deviation_pct": -55.9
+    },
+    {
+      "cna_name": "AMD",
+      "current_count": 5,
+      "deviation_pct": -66.3
+    },
+    {
+      "cna_name": "Hackrate",
+      "current_count": 1,
+      "deviation_pct": -66.7
+    },
+    {
+      "cna_name": "TPLink",
+      "current_count": 5,
+      "deviation_pct": -69.8
+    },
+    {
+      "cna_name": "Grayback",
+      "current_count": 2,
+      "deviation_pct": -71.4
+    }
+  ]
+}

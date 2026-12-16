@@ -6,13 +6,13 @@
   "country": "UK",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 6.5,
+  "baseline_avg": 5.78,
   "current_count": 3,
-  "deviation_pct": -53.8,
-  "days_since_last_cve": 11,
-  "std_dev": 6.55,
-  "threshold_low": 3.25,
-  "threshold_high": 16.25,
+  "deviation_pct": -48.1,
+  "days_since_last_cve": 12,
+  "std_dev": 5.59,
+  "threshold_low": 2.89,
+  "threshold_high": 14.44,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,7 +71,7 @@
     },
     {
       "month": "Days 60-30",
-      "count": 8,
+      "count": 2,
       "is_current": false
     },
     {

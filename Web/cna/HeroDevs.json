@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://docs.herodevs.com/advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 2.88,
-  "current_count": 3,
-  "deviation_pct": 4.3,
-  "days_since_last_cve": 13,
-  "std_dev": 2.03,
+  "current_count": 7,
+  "deviation_pct": 143.5,
+  "days_since_last_cve": 0,
+  "std_dev": 2.1,
   "threshold_low": 1.44,
   "threshold_high": 7.19,
   "timeline_13months": [
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 7,
+      "count": 1,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 3,
+      "count": 7,
       "is_current": true
     }
   ]
