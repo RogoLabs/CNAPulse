@@ -1,30 +1,20 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T12:31:00.190653",
-  "total_cnas": 621,
-  "cnas_growth": 117,
-  "cnas_normal": 119,
+  "generated_at": "2026-12-17T19:33:26.343795",
+  "total_cnas": 617,
+  "cnas_growth": 106,
+  "cnas_normal": 130,
   "cnas_declining": 210,
-  "cnas_inactive": 175,
+  "cnas_inactive": 171,
   "top_growth": [
-    {
-      "cna_name": "XWiki",
-      "current_count": 28,
-      "deviation_pct": 999999.0
-    },
     {
       "cna_name": "Pentaho",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Symfony",
-      "current_count": 151,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
+      "cna_name": "Uniview",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
@@ -33,12 +23,27 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pydantic",
-      "current_count": 20,
+      "cna_name": "Airlock",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Airlock",
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Solidigm",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 151,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Nitro",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -48,17 +53,22 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "OS-S",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 121,
+      "cna_name": "Pydantic",
+      "current_count": 20,
       "deviation_pct": 999999.0
     }
   ],
   "top_declining": [
+    {
+      "cna_name": "atlassian",
+      "current_count": 7,
+      "deviation_pct": 63.3
+    },
+    {
+      "cna_name": "Google_Devices",
+      "current_count": 57,
+      "deviation_pct": 48.7
+    },
     {
       "cna_name": "oracle",
       "current_count": 734,
@@ -70,24 +80,14 @@
       "deviation_pct": -5.1
     },
     {
-      "cna_name": "NCSC-FI",
+      "cna_name": "SN",
       "current_count": 2,
       "deviation_pct": -20.0
     },
     {
-      "cna_name": "imaginationtech",
-      "current_count": 3,
-      "deviation_pct": -36.5
-    },
-    {
-      "cna_name": "Foxit",
-      "current_count": 5,
-      "deviation_pct": -51.0
-    },
-    {
-      "cna_name": "HashiCorp",
-      "current_count": 3,
-      "deviation_pct": -57.1
+      "cna_name": "Mitsubishi",
+      "current_count": 1,
+      "deviation_pct": -57.9
     },
     {
       "cna_name": "Document Fdn.",
@@ -95,9 +95,9 @@
       "deviation_pct": -58.3
     },
     {
-      "cna_name": "TPLink",
-      "current_count": 6,
-      "deviation_pct": -63.8
+      "cna_name": "samsung.tv_appliance",
+      "current_count": 3,
+      "deviation_pct": -63.0
     },
     {
       "cna_name": "bosch",
