@@ -1,34 +1,44 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17T04:51:12.846345",
+  "generated_at": "2026-12-17T12:31:00.190653",
   "total_cnas": 621,
-  "cnas_growth": 114,
+  "cnas_growth": 117,
   "cnas_normal": 119,
-  "cnas_declining": 212,
-  "cnas_inactive": 176,
+  "cnas_declining": 210,
+  "cnas_inactive": 175,
   "top_growth": [
     {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
       "cna_name": "XWiki",
-      "current_count": 26,
+      "current_count": 28,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "OS-S",
+      "cna_name": "Pentaho",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
-      "current_count": 1,
+      "cna_name": "Symfony",
+      "current_count": 151,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XONA",
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "gnutls",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pydantic",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Airlock",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -38,23 +48,13 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Solidigm",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pentaho",
+      "cna_name": "OS-S",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pointsharp",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Uniview",
-      "current_count": 1,
+      "cna_name": "AISLE",
+      "current_count": 121,
       "deviation_pct": 999999.0
     }
   ],
@@ -80,11 +80,6 @@
       "deviation_pct": -36.5
     },
     {
-      "cna_name": "Octopus",
-      "current_count": 3,
-      "deviation_pct": -37.9
-    },
-    {
       "cna_name": "Foxit",
       "current_count": 5,
       "deviation_pct": -51.0
@@ -108,6 +103,11 @@
       "cna_name": "bosch",
       "current_count": 1,
       "deviation_pct": -64.3
+    },
+    {
+      "cna_name": "AMD",
+      "current_count": 5,
+      "deviation_pct": -65.7
     }
   ]
 }

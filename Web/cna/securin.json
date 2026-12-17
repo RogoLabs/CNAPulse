@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.securin.io/discover-zero-days",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 14.6,
-  "current_count": 4,
-  "deviation_pct": -72.6,
-  "days_since_last_cve": 22,
-  "std_dev": 13.32,
+  "current_count": 16,
+  "deviation_pct": 9.6,
+  "days_since_last_cve": 0,
+  "std_dev": 15.06,
   "threshold_low": 7.3,
   "threshold_high": 36.5,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 4,
+      "count": 16,
       "is_current": true
     }
   ]
