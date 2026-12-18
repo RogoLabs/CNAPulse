@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://mattermost.com/security-updates/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 16.83,
   "current_count": 33,
   "deviation_pct": 96.0,

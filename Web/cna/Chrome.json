@@ -5,10 +5,10 @@
   "cna_advisory_url": "https://chromereleases.googleblog.com/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 350.17,
-  "current_count": 755,
-  "deviation_pct": 115.6,
+  "current_count": 757,
+  "deviation_pct": 116.2,
   "days_since_last_cve": 0,
   "std_dev": 314.95,
   "threshold_low": 175.08,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 755,
+      "count": 757,
       "is_current": true
     }
   ]
