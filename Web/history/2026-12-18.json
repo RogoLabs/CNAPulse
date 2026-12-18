@@ -1,34 +1,29 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T17:28:59.525527",
+  "generated_at": "2026-12-18T21:41:02.928515",
   "total_cnas": 617,
-  "cnas_growth": 105,
-  "cnas_normal": 132,
-  "cnas_declining": 210,
+  "cnas_growth": 104,
+  "cnas_normal": 131,
+  "cnas_declining": 212,
   "cnas_inactive": 170,
   "top_growth": [
-    {
-      "cna_name": "Symfony",
-      "current_count": 151,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Stryker",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
     {
       "cna_name": "TrueNAS",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pydantic",
-      "current_count": 20,
+      "cna_name": "Uniview",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
       "cna_name": "Pointsharp",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
@@ -38,23 +33,28 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "AISLE",
-      "current_count": 121,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Kludex",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "XONA",
+      "cna_name": "avaya",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "gnutls",
-      "current_count": 3,
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Toshiba",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Ribose",
+      "current_count": 17,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Kludex",
+      "current_count": 5,
       "deviation_pct": 999999.0
     }
   ],
@@ -85,6 +85,11 @@
       "deviation_pct": -5.1
     },
     {
+      "cna_name": "OpenVPN",
+      "current_count": 4,
+      "deviation_pct": -8.6
+    },
+    {
       "cna_name": "openssl",
       "current_count": 5,
       "deviation_pct": -47.4
@@ -103,11 +108,6 @@
       "cna_name": "samsung.tv_appliance",
       "current_count": 3,
       "deviation_pct": -63.0
-    },
-    {
-      "cna_name": "bosch",
-      "current_count": 1,
-      "deviation_pct": -64.3
     }
   ]
 }
