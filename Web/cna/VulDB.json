@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://vuldb.com/?cna.recent",
   "country": "Switzerland",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 580.08,
-  "current_count": 1229,
-  "deviation_pct": 111.9,
+  "status": "Growth",
+  "baseline_avg": 578.92,
+  "current_count": 1238,
+  "deviation_pct": 113.8,
   "days_since_last_cve": 0,
-  "std_dev": 150.15,
-  "threshold_low": 290.04,
-  "threshold_high": 1450.21,
+  "std_dev": 152.53,
+  "threshold_low": 289.46,
+  "threshold_high": 1447.29,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 1229,
+      "count": 1238,
       "is_current": true
     }
   ]

@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://security.tanium.com/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 19.29,
-  "current_count": 49,
-  "deviation_pct": 154.1,
+  "status": "Growth",
+  "baseline_avg": 22.86,
+  "current_count": 24,
+  "deviation_pct": 5.0,
   "days_since_last_cve": 24,
-  "std_dev": 21.41,
-  "threshold_low": 9.64,
-  "threshold_high": 48.21,
+  "std_dev": 28.35,
+  "threshold_low": 11.43,
+  "threshold_high": 57.14,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 19,
+      "count": 44,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 49,
+      "count": 24,
       "is_current": true
     }
   ]

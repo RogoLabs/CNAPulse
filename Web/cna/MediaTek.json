@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.mediatek.com/product-security-bulletin",
   "country": "Taiwan",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 21.67,
-  "current_count": 79,
-  "deviation_pct": 264.6,
-  "days_since_last_cve": 11,
+  "current_count": 88,
+  "deviation_pct": 306.2,
+  "days_since_last_cve": 0,
   "std_dev": 15.45,
   "threshold_low": 10.83,
   "threshold_high": 54.17,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 79,
+      "count": 88,
       "is_current": true
     }
   ]

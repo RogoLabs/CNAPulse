@@ -1,30 +1,15 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:13:53.629936",
-  "total_cnas": 621,
-  "cnas_growth": 120,
-  "cnas_normal": 117,
+  "generated_at": "2026-12-18T17:28:59.525527",
+  "total_cnas": 617,
+  "cnas_growth": 105,
+  "cnas_normal": 132,
   "cnas_declining": 210,
-  "cnas_inactive": 174,
+  "cnas_inactive": 170,
   "top_growth": [
     {
-      "cna_name": "Vim",
-      "current_count": 2,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "XWiki",
-      "current_count": 30,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Solidigm",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 121,
+      "cna_name": "Symfony",
+      "current_count": 151,
       "deviation_pct": 999999.0
     },
     {
@@ -33,12 +18,17 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "iManage",
-      "current_count": 3,
+      "cna_name": "TrueNAS",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Kludex",
+      "cna_name": "Pydantic",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
@@ -48,13 +38,23 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Ribose",
-      "current_count": 17,
+      "cna_name": "AISLE",
+      "current_count": 121,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Kludex",
+      "current_count": 4,
       "deviation_pct": 999999.0
     },
     {
       "cna_name": "XONA",
       "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "gnutls",
+      "current_count": 3,
       "deviation_pct": 999999.0
     }
   ],
@@ -62,12 +62,22 @@
     {
       "cna_name": "atlassian",
       "current_count": 7,
-      "deviation_pct": 63.3
+      "deviation_pct": 86.7
     },
     {
-      "cna_name": "Acronis",
-      "current_count": 11,
-      "deviation_pct": 45.3
+      "cna_name": "Google_Devices",
+      "current_count": 57,
+      "deviation_pct": 48.7
+    },
+    {
+      "cna_name": "OX",
+      "current_count": 18,
+      "deviation_pct": 23.5
+    },
+    {
+      "cna_name": "f5",
+      "current_count": 14,
+      "deviation_pct": 3.3
     },
     {
       "cna_name": "talos",
@@ -75,39 +85,29 @@
       "deviation_pct": -5.1
     },
     {
-      "cna_name": "NCSC-FI",
-      "current_count": 2,
-      "deviation_pct": -20.0
-    },
-    {
-      "cna_name": "imaginationtech",
-      "current_count": 3,
-      "deviation_pct": -36.5
-    },
-    {
-      "cna_name": "Foxit",
+      "cna_name": "openssl",
       "current_count": 5,
-      "deviation_pct": -51.0
+      "deviation_pct": -47.4
     },
     {
-      "cna_name": "HashiCorp",
+      "cna_name": "Mitsubishi",
+      "current_count": 1,
+      "deviation_pct": -57.9
+    },
+    {
+      "cna_name": "sba-research",
+      "current_count": 1,
+      "deviation_pct": -60.0
+    },
+    {
+      "cna_name": "samsung.tv_appliance",
       "current_count": 3,
-      "deviation_pct": -57.1
-    },
-    {
-      "cna_name": "TPLink",
-      "current_count": 6,
-      "deviation_pct": -63.8
+      "deviation_pct": -63.0
     },
     {
       "cna_name": "bosch",
       "current_count": 1,
       "deviation_pct": -64.3
-    },
-    {
-      "cna_name": "AMD",
-      "current_count": 5,
-      "deviation_pct": -65.7
     }
   ]
 }

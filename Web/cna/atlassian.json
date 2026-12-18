@@ -6,13 +6,13 @@
   "country": "Australia",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 4.29,
+  "baseline_avg": 3.75,
   "current_count": 7,
-  "deviation_pct": 63.3,
+  "deviation_pct": 86.7,
   "days_since_last_cve": 8,
-  "std_dev": 5.91,
-  "threshold_low": 2.14,
-  "threshold_high": 10.71,
+  "std_dev": 5.44,
+  "threshold_low": 1.88,
+  "threshold_high": 9.38,
   "timeline_13months": [
     {
       "month": "Days 390-360",

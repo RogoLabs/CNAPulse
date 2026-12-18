@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://my.f5.com/manage/s/new-updated-articles#f-f5_document_type=Security%20Advisory&aq=%40f5_updated_published_date%20%3E%3D%20now-90d%20OR%20%40f5_original_published_date%20%3E%3D%20now-90d",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 12.5,
-  "current_count": 36,
-  "deviation_pct": 188.0,
-  "days_since_last_cve": 8,
-  "std_dev": 16.25,
-  "threshold_low": 6.25,
-  "threshold_high": 31.25,
+  "status": "Declining",
+  "baseline_avg": 13.56,
+  "current_count": 14,
+  "deviation_pct": 3.3,
+  "days_since_last_cve": 9,
+  "std_dev": 15.89,
+  "threshold_low": 6.78,
+  "threshold_high": 33.89,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 0,
+      "count": 22,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 36,
+      "count": 14,
       "is_current": true
     }
   ]
