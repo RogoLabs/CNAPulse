@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://docs.zephyrproject.org/latest/security/vulnerabilities.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 23.36,
-  "current_count": 74,
-  "deviation_pct": 216.7,
-  "days_since_last_cve": 0,
-  "std_dev": 24.48,
-  "threshold_low": 11.68,
-  "threshold_high": 58.41,
+  "status": "Normal",
+  "baseline_avg": 23.45,
+  "current_count": 73,
+  "deviation_pct": 211.2,
+  "days_since_last_cve": 1,
+  "std_dev": 24.85,
+  "threshold_low": 11.73,
+  "threshold_high": 58.64,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 46,
+      "count": 47,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 74,
+      "count": 73,
       "is_current": true
     }
   ]

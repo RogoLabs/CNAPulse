@@ -1,22 +1,22 @@
 {
-  "assigner_id": "ca2a266c-be2f-4d4b-92d0-47b76b1a9c4e",
+  "assigner_id": "unknown",
   "cna_name": "Perforce",
   "cna_org_name": "Perforce",
   "cna_advisory_url": "https://portal.perforce.com/s/cve-dashboard",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 3.5,
-  "current_count": 2,
-  "deviation_pct": -42.9,
-  "days_since_last_cve": 7,
-  "std_dev": 2.74,
-  "threshold_low": 1.75,
-  "threshold_high": 8.75,
+  "status": "Inactive",
+  "baseline_avg": 0.0,
+  "current_count": 0,
+  "deviation_pct": 0.0,
+  "days_since_last_cve": null,
+  "std_dev": null,
+  "threshold_low": 0.0,
+  "threshold_high": 0.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
@@ -36,12 +36,12 @@
     },
     {
       "month": "Days 270-240",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Days 240-210",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
@@ -51,7 +51,7 @@
     },
     {
       "month": "Days 180-150",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
@@ -61,22 +61,22 @@
     },
     {
       "month": "Days 120-90",
-      "count": 3,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Days 90-60",
-      "count": 9,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Days 60-30",
-      "count": 2,
+      "count": 0,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 2,
+      "count": 0,
       "is_current": true
     }
   ]
