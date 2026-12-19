@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T20:57:35.002753",
+  "generated_at": "2026-12-19T23:46:01.162146",
   "total_cnas": 617,
   "cnas_growth": 104,
   "cnas_normal": 127,
@@ -8,7 +8,37 @@
   "cnas_inactive": 171,
   "top_growth": [
     {
+      "cna_name": "Uniview",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Symfony",
+      "current_count": 151,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
       "cna_name": "Toshiba",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -18,43 +48,13 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Vim",
-      "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Ribose",
-      "current_count": 17,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "OS-S",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 121,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "iManage",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "XONA",
+      "cna_name": "TrueNAS",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Stryker",
-      "current_count": 3,
+      "cna_name": "Kludex",
+      "current_count": 7,
       "deviation_pct": 999999.0
     }
   ],
