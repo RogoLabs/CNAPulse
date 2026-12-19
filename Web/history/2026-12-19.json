@@ -1,30 +1,20 @@
 {
   "date": "2026-12-19",
-  "generated_at": "2026-12-19T04:04:55.180773",
+  "generated_at": "2026-12-19T11:35:22.551030",
   "total_cnas": 617,
-  "cnas_growth": 103,
-  "cnas_normal": 131,
+  "cnas_growth": 105,
+  "cnas_normal": 128,
   "cnas_declining": 213,
-  "cnas_inactive": 170,
+  "cnas_inactive": 171,
   "top_growth": [
     {
-      "cna_name": "Stryker",
-      "current_count": 3,
+      "cna_name": "Ribose",
+      "current_count": 17,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pentaho",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "KSAcademy",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
@@ -38,13 +28,18 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
+      "cna_name": "KSAcademy",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Ribose",
-      "current_count": 17,
+      "cna_name": "Uniview",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 38,
       "deviation_pct": 999999.0
     },
     {
@@ -53,8 +48,13 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pointsharp",
-      "current_count": 3,
+      "cna_name": "Symfony",
+      "current_count": 151,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "TrueNAS",
+      "current_count": 1,
       "deviation_pct": 999999.0
     }
   ],
@@ -95,6 +95,11 @@
       "deviation_pct": -47.4
     },
     {
+      "cna_name": "ThinkstAppliedResearch",
+      "current_count": 1,
+      "deviation_pct": -57.1
+    },
+    {
       "cna_name": "Mitsubishi",
       "current_count": 1,
       "deviation_pct": -57.9
@@ -103,11 +108,6 @@
       "cna_name": "sba-research",
       "current_count": 1,
       "deviation_pct": -60.0
-    },
-    {
-      "cna_name": "samsung.tv_appliance",
-      "current_count": 3,
-      "deviation_pct": -63.0
     }
   ]
 }
