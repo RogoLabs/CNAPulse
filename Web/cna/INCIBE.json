@@ -6,13 +6,13 @@
   "country": "Spain",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 27.92,
+  "baseline_avg": 27.75,
   "current_count": 58,
-  "deviation_pct": 107.8,
+  "deviation_pct": 109.0,
   "days_since_last_cve": 1,
-  "std_dev": 21.15,
-  "threshold_low": 13.96,
-  "threshold_high": 69.79,
+  "std_dev": 21.21,
+  "threshold_low": 13.88,
+  "threshold_high": 69.38,
   "timeline_13months": [
     {
       "month": "Days 390-360",
