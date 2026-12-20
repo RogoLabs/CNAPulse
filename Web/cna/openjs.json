@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://cna.openjsf.org/security-advisories.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 17.73,
-  "current_count": 54,
-  "deviation_pct": 204.6,
-  "days_since_last_cve": 2,
-  "std_dev": 16.47,
-  "threshold_low": 8.86,
-  "threshold_high": 44.32,
+  "status": "Growth",
+  "baseline_avg": 17.82,
+  "current_count": 53,
+  "deviation_pct": 197.4,
+  "days_since_last_cve": 3,
+  "std_dev": 16.68,
+  "threshold_low": 8.91,
+  "threshold_high": 44.55,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 47,
+      "count": 48,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 54,
+      "count": 53,
       "is_current": true
     }
   ]
