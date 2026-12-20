@@ -1,11 +1,11 @@
 {
   "date": "2026-12-20",
-  "generated_at": "2026-12-20T11:44:44.450511",
-  "total_cnas": 617,
-  "cnas_growth": 100,
-  "cnas_normal": 131,
-  "cnas_declining": 215,
-  "cnas_inactive": 171,
+  "generated_at": "2026-12-20T16:55:40.665962",
+  "total_cnas": 625,
+  "cnas_growth": 94,
+  "cnas_normal": 133,
+  "cnas_declining": 219,
+  "cnas_inactive": 179,
   "top_growth": [
     {
       "cna_name": "XWiki",
@@ -13,33 +13,33 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Solidigm",
-      "current_count": 4,
+      "cna_name": "Pentaho",
+      "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "KSAcademy",
+      "cna_name": "TrueNAS",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Ribose",
-      "current_count": 17,
+      "cna_name": "Toshiba",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Symfony",
-      "current_count": 151,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Vim",
-      "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "obdev",
+      "cna_name": "Pointsharp",
       "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
@@ -48,13 +48,13 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "OS-S",
-      "current_count": 3,
+      "cna_name": "Kludex",
+      "current_count": 7,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
+      "cna_name": "AISLE",
+      "current_count": 121,
       "deviation_pct": 999999.0
     }
   ],
@@ -65,9 +65,14 @@
       "deviation_pct": 86.7
     },
     {
-      "cna_name": "Google_Devices",
-      "current_count": 57,
-      "deviation_pct": 48.7
+      "cna_name": "TQtC",
+      "current_count": 9,
+      "deviation_pct": 28.6
+    },
+    {
+      "cna_name": "JetBrains",
+      "current_count": 53,
+      "deviation_pct": 16.1
     },
     {
       "cna_name": "OX",
@@ -75,9 +80,9 @@
       "deviation_pct": 5.9
     },
     {
-      "cna_name": "f5",
-      "current_count": 14,
-      "deviation_pct": 3.3
+      "cna_name": "facebook",
+      "current_count": 4,
+      "deviation_pct": 3.2
     },
     {
       "cna_name": "fedora",
@@ -85,9 +90,9 @@
       "deviation_pct": -23.1
     },
     {
-      "cna_name": "OpenVPN",
-      "current_count": 3,
-      "deviation_pct": -33.3
+      "cna_name": "Pega",
+      "current_count": 1,
+      "deviation_pct": -40.0
     },
     {
       "cna_name": "imaginationtech",
@@ -95,19 +100,14 @@
       "deviation_pct": -42.3
     },
     {
+      "cna_name": "PSF",
+      "current_count": 3,
+      "deviation_pct": -42.9
+    },
+    {
       "cna_name": "openssl",
       "current_count": 5,
       "deviation_pct": -47.4
-    },
-    {
-      "cna_name": "ThinkstAppliedResearch",
-      "current_count": 1,
-      "deviation_pct": -57.1
-    },
-    {
-      "cna_name": "Mitsubishi",
-      "current_count": 1,
-      "deviation_pct": -57.9
     }
   ]
 }

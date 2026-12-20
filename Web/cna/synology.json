@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://www.synology.com/en-global/security/advisory",
   "country": "Taiwan",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 12.71,
   "current_count": 15,
   "deviation_pct": 18.0,
