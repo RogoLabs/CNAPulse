@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.twcert.org.tw/tw/lp-132-1.html",
   "country": "Taiwan",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 16.08,
-  "current_count": 30,
-  "deviation_pct": 86.5,
-  "days_since_last_cve": 3,
-  "std_dev": 8.63,
+  "current_count": 31,
+  "deviation_pct": 92.7,
+  "days_since_last_cve": 0,
+  "std_dev": 9.43,
   "threshold_low": 8.04,
   "threshold_high": 40.21,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 30,
+      "count": 31,
       "is_current": true
     }
   ]

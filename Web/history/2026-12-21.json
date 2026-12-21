@@ -1,44 +1,34 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T04:17:18.400292",
+  "generated_at": "2026-12-21T14:26:05.785552",
   "total_cnas": 617,
-  "cnas_growth": 100,
-  "cnas_normal": 130,
-  "cnas_declining": 216,
-  "cnas_inactive": 171,
+  "cnas_growth": 105,
+  "cnas_normal": 128,
+  "cnas_declining": 214,
+  "cnas_inactive": 170,
   "top_growth": [
     {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Ribose",
-      "current_count": 17,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "AISLE",
-      "current_count": 149,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "iManage",
+      "cna_name": "Pentaho",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Symfony",
-      "current_count": 151,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
-      "deviation_pct": 999999.0
-    },
-    {
       "cna_name": "avaya",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "OS-S",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "TrueNAS",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -48,12 +38,22 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XWiki",
-      "current_count": 38,
+      "cna_name": "Symfony",
+      "current_count": 155,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pentaho",
+      "cna_name": "Ribose",
+      "current_count": 17,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
       "current_count": 3,
       "deviation_pct": 999999.0
     }
@@ -95,11 +95,6 @@
       "deviation_pct": -42.3
     },
     {
-      "cna_name": "Silabs",
-      "current_count": 3,
-      "deviation_pct": -44.4
-    },
-    {
       "cna_name": "openssl",
       "current_count": 5,
       "deviation_pct": -47.4
@@ -108,6 +103,11 @@
       "cna_name": "ThinkstAppliedResearch",
       "current_count": 1,
       "deviation_pct": -57.1
+    },
+    {
+      "cna_name": "Mitsubishi",
+      "current_count": 1,
+      "deviation_pct": -57.9
     }
   ]
 }

@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://trust.canva.com/",
   "country": "Australia",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 5.33,
-  "current_count": 0,
-  "deviation_pct": -100.0,
-  "days_since_last_cve": 31,
+  "current_count": 6,
+  "deviation_pct": 12.5,
+  "days_since_last_cve": 0,
   "std_dev": 1.53,
   "threshold_low": 2.67,
   "threshold_high": 13.33,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 0,
+      "count": 6,
       "is_current": true
     }
   ]

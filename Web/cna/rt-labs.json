@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://rt-labs.com/cyber-security/",
   "country": "Sweden",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 20.0,
-  "current_count": 22,
-  "deviation_pct": 10.0,
-  "days_since_last_cve": 2,
+  "status": "Declining",
+  "baseline_avg": 41.0,
+  "current_count": 1,
+  "deviation_pct": -97.6,
+  "days_since_last_cve": 3,
   "std_dev": null,
-  "threshold_low": 10.0,
-  "threshold_high": 50.0,
+  "threshold_low": 20.5,
+  "threshold_high": 102.5,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 9,
+      "count": 30,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 22,
+      "count": 1,
       "is_current": true
     }
   ]
