@@ -1,50 +1,15 @@
 {
   "date": "2026-12-21",
-  "generated_at": "2026-12-21T14:26:05.785552",
+  "generated_at": "2026-12-21T22:25:57.787488",
   "total_cnas": 617,
-  "cnas_growth": 105,
-  "cnas_normal": 128,
-  "cnas_declining": 214,
+  "cnas_growth": 106,
+  "cnas_normal": 130,
+  "cnas_declining": 211,
   "cnas_inactive": 170,
   "top_growth": [
     {
-      "cna_name": "Pentaho",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "avaya",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "OS-S",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
       "cna_name": "KSAcademy",
       "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "obdev",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Symfony",
-      "current_count": 155,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Ribose",
-      "current_count": 17,
       "deviation_pct": 999999.0
     },
     {
@@ -54,6 +19,41 @@
     },
     {
       "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Uniview",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "TrueNAS",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "OS-S",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Kludex",
+      "current_count": 7,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "AISLE",
+      "current_count": 154,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
       "current_count": 3,
       "deviation_pct": 999999.0
     }
@@ -81,8 +81,8 @@
     },
     {
       "cna_name": "fedora",
-      "current_count": 7,
-      "deviation_pct": -23.1
+      "current_count": 9,
+      "deviation_pct": -1.1
     },
     {
       "cna_name": "OpenVPN",
