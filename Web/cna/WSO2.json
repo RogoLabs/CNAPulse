@@ -1,9 +1,9 @@
 {
   "assigner_id": "ed10eef1-636d-4fbe-9993-6890dfa878f8",
   "cna_name": "WSO2",
-  "cna_org_name": "WSO2 LLC",
-  "cna_advisory_url": "https://security.docs.wso2.com/en/latest/security-announcements/",
-  "country": "USA",
+  "cna_org_name": "WSO2",
+  "cna_advisory_url": "",
+  "country": "",
   "scope_type": "",
   "status": "Declining",
   "baseline_avg": 10.5,

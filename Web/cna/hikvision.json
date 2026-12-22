@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://us.hikvision.com/en/support-resources/cybersecurity-center/security-notices",
   "country": "China",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 3.0,
   "current_count": 4,
   "deviation_pct": 33.3,

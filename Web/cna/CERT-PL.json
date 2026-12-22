@@ -6,13 +6,13 @@
   "country": "Poland",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 32.92,
+  "baseline_avg": 32.75,
   "current_count": 54,
-  "deviation_pct": 64.1,
+  "deviation_pct": 64.9,
   "days_since_last_cve": 0,
-  "std_dev": 20.01,
-  "threshold_low": 16.46,
-  "threshold_high": 82.29,
+  "std_dev": 20.1,
+  "threshold_low": 16.38,
+  "threshold_high": 81.88,
   "timeline_13months": [
     {
       "month": "Days 390-360",
