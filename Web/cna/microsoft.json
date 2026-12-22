@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://www.microsoft.com/en-us/msrc/technical-security-notifications",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 466.75,
   "current_count": 1361,
   "deviation_pct": 191.6,
