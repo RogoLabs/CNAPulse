@@ -7,10 +7,10 @@
   "scope_type": "",
   "status": "Growth",
   "baseline_avg": 825.17,
-  "current_count": 3174,
-  "deviation_pct": 284.6,
+  "current_count": 3178,
+  "deviation_pct": 285.1,
   "days_since_last_cve": 0,
-  "std_dev": 509.08,
+  "std_dev": 528.08,
   "threshold_low": 412.58,
   "threshold_high": 2062.92,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 3174,
+      "count": 3178,
       "is_current": true
     }
   ]
