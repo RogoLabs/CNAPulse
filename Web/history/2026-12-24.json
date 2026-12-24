@@ -1,24 +1,24 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T01:13:29.294663",
+  "generated_at": "2026-12-24T09:55:15.282576",
   "total_cnas": 619,
   "cnas_growth": 107,
-  "cnas_normal": 125,
-  "cnas_declining": 215,
+  "cnas_normal": 123,
+  "cnas_declining": 217,
   "cnas_inactive": 172,
   "top_growth": [
+    {
+      "cna_name": "Toshiba",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
     {
       "cna_name": "Cyberwatch",
       "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "AISLE",
-      "current_count": 154,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "KSAcademy",
+      "cna_name": "TrueNAS",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
@@ -28,33 +28,33 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XWiki",
-      "current_count": 39,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Yealink",
-      "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "XONA",
-      "current_count": 2,
-      "deviation_pct": 999999.0
-    },
-    {
       "cna_name": "avaya",
       "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
-      "current_count": 1,
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Vim",
+      "current_count": 6,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "iManage",
+      "current_count": 3,
       "deviation_pct": 999999.0
     }
   ],
@@ -100,9 +100,9 @@
       "deviation_pct": -44.7
     },
     {
-      "cna_name": "FSI",
-      "current_count": 1,
-      "deviation_pct": -54.5
+      "cna_name": "Ubiquiti",
+      "current_count": 6,
+      "deviation_pct": -51.0
     },
     {
       "cna_name": "Mitsubishi",

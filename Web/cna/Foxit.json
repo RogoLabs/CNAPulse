@@ -5,11 +5,11 @@
   "cna_advisory_url": "https://www.foxit.com/support/security.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Normal",
   "baseline_avg": 11.33,
-  "current_count": 5,
-  "deviation_pct": -55.9,
-  "days_since_last_cve": 22,
+  "current_count": 9,
+  "deviation_pct": -20.6,
+  "days_since_last_cve": 0,
   "std_dev": 11.81,
   "threshold_low": 5.67,
   "threshold_high": 28.33,
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 5,
+      "count": 9,
       "is_current": true
     }
   ]
