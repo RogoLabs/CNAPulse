@@ -10,7 +10,7 @@
   "current_count": 60,
   "deviation_pct": 65.5,
   "days_since_last_cve": 1,
-  "std_dev": 36.32,
+  "std_dev": 35.64,
   "threshold_low": 18.12,
   "threshold_high": 90.62,
   "timeline_13months": [
