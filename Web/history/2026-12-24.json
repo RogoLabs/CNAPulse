@@ -1,12 +1,37 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-24T09:55:15.282576",
-  "total_cnas": 619,
-  "cnas_growth": 107,
-  "cnas_normal": 123,
-  "cnas_declining": 217,
-  "cnas_inactive": 172,
+  "generated_at": "2026-12-24T18:22:56.261257",
+  "total_cnas": 627,
+  "cnas_growth": 97,
+  "cnas_normal": 126,
+  "cnas_declining": 224,
+  "cnas_inactive": 180,
   "top_growth": [
+    {
+      "cna_name": "Yealink",
+      "current_count": 6,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Kludex",
+      "current_count": 7,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Vim",
+      "current_count": 6,
+      "deviation_pct": 999999.0
+    },
     {
       "cna_name": "Toshiba",
       "current_count": 1,
@@ -18,22 +43,7 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "TrueNAS",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pointsharp",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "avaya",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pentaho",
+      "cna_name": "Stryker",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
@@ -43,18 +53,8 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Vim",
-      "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Stryker",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "iManage",
-      "current_count": 3,
+      "cna_name": "Uniview",
+      "current_count": 1,
       "deviation_pct": 999999.0
     }
   ],
@@ -65,9 +65,14 @@
       "deviation_pct": 86.7
     },
     {
-      "cna_name": "Secur0",
-      "current_count": 9,
-      "deviation_pct": 14.9
+      "cna_name": "TQtC",
+      "current_count": 8,
+      "deviation_pct": 11.6
+    },
+    {
+      "cna_name": "JetBrains",
+      "current_count": 51,
+      "deviation_pct": 11.3
     },
     {
       "cna_name": "fedora",
@@ -75,9 +80,9 @@
       "deviation_pct": -1.1
     },
     {
-      "cna_name": "f5",
-      "current_count": 13,
-      "deviation_pct": -4.9
+      "cna_name": "Document Fdn.",
+      "current_count": 7,
+      "deviation_pct": -12.5
     },
     {
       "cna_name": "imaginationtech",
@@ -85,29 +90,24 @@
       "deviation_pct": -23.1
     },
     {
-      "cna_name": "OpenVPN",
-      "current_count": 3,
-      "deviation_pct": -25.0
-    },
-    {
       "cna_name": "facebook",
       "current_count": 3,
       "deviation_pct": -25.0
     },
     {
-      "cna_name": "openssl",
-      "current_count": 6,
-      "deviation_pct": -44.7
+      "cna_name": "puppet",
+      "current_count": 2,
+      "deviation_pct": -36.4
     },
     {
-      "cna_name": "Ubiquiti",
-      "current_count": 6,
-      "deviation_pct": -51.0
-    },
-    {
-      "cna_name": "Mitsubishi",
+      "cna_name": "Netskope",
       "current_count": 1,
-      "deviation_pct": -55.6
+      "deviation_pct": -40.0
+    },
+    {
+      "cna_name": "Pega",
+      "current_count": 1,
+      "deviation_pct": -40.0
     }
   ]
 }

@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.mozilla.org/en-US/security/advisories/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 82.17,
-  "current_count": 245,
-  "deviation_pct": 198.2,
-  "days_since_last_cve": 8,
-  "std_dev": 76.85,
-  "threshold_low": 41.08,
-  "threshold_high": 205.42,
+  "status": "Normal",
+  "baseline_avg": 92.17,
+  "current_count": 125,
+  "deviation_pct": 35.6,
+  "days_since_last_cve": 9,
+  "std_dev": 107.6,
+  "threshold_low": 46.08,
+  "threshold_high": 230.42,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 111,
+      "count": 231,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 245,
+      "count": 125,
       "is_current": true
     }
   ]

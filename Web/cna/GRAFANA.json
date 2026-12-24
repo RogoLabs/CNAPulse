@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://grafana.com/security/security-advisories/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 8.18,
   "current_count": 30,
   "deviation_pct": 266.7,

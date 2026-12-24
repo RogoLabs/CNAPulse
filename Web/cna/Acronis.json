@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://security-advisory.acronis.com/advisories",
   "country": "Switzerland",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 5.89,
   "current_count": 12,
   "deviation_pct": 103.8,
