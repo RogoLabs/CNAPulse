@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://cert.pl/cve/",
   "country": "Poland",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 32.75,
   "current_count": 57,
   "deviation_pct": 74.0,

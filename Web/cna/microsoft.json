@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.microsoft.com/en-us/msrc/technical-security-notifications",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 468.08,
-  "current_count": 1345,
-  "deviation_pct": 187.3,
-  "days_since_last_cve": 6,
-  "std_dev": 482.78,
-  "threshold_low": 234.04,
-  "threshold_high": 1170.21,
+  "status": "Growth",
+  "baseline_avg": 468.17,
+  "current_count": 1344,
+  "deviation_pct": 187.1,
+  "days_since_last_cve": 7,
+  "std_dev": 482.82,
+  "threshold_low": 234.08,
+  "threshold_high": 1170.42,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 1114,
+      "count": 1115,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 1345,
+      "count": 1344,
       "is_current": true
     }
   ]

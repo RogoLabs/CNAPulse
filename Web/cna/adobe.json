@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://helpx.adobe.com/security.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 107.83,
-  "current_count": 285,
-  "deviation_pct": 164.3,
+  "status": "Normal",
+  "baseline_avg": 116.08,
+  "current_count": 186,
+  "deviation_pct": 60.2,
   "days_since_last_cve": 2,
-  "std_dev": 60.38,
-  "threshold_low": 53.92,
-  "threshold_high": 269.58,
+  "std_dev": 70.75,
+  "threshold_low": 58.04,
+  "threshold_high": 290.21,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 125,
+      "count": 224,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 285,
+      "count": 186,
       "is_current": true
     }
   ]

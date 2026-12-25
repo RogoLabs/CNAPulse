@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://gitlab.com/gitlab-org/cves",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 47.25,
   "current_count": 59,
   "deviation_pct": 24.9,
