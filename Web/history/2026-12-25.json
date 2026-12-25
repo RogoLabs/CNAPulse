@@ -1,30 +1,15 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T01:07:32.330700",
-  "total_cnas": 619,
-  "cnas_growth": 104,
-  "cnas_normal": 121,
-  "cnas_declining": 222,
-  "cnas_inactive": 172,
+  "generated_at": "2026-12-25T09:56:45.022144",
+  "total_cnas": 627,
+  "cnas_growth": 95,
+  "cnas_normal": 123,
+  "cnas_declining": 229,
+  "cnas_inactive": 180,
   "top_growth": [
     {
-      "cna_name": "Yealink",
+      "cna_name": "Vim",
       "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Solidigm",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Uniview",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
@@ -33,8 +18,23 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "avaya",
+      "cna_name": "Pointsharp",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Yealink",
+      "current_count": 6,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "TrueNAS",
       "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 2,
       "deviation_pct": 999999.0
     },
     {
@@ -43,18 +43,18 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Pentaho",
-      "current_count": 3,
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "AISLE",
-      "current_count": 154,
+      "cna_name": "Solidigm",
+      "current_count": 4,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Vim",
-      "current_count": 6,
+      "cna_name": "avaya",
+      "current_count": 1,
       "deviation_pct": 999999.0
     }
   ],
@@ -65,9 +65,14 @@
       "deviation_pct": 86.7
     },
     {
-      "cna_name": "SolarWinds",
+      "cna_name": "TQtC",
       "current_count": 8,
-      "deviation_pct": 20.0
+      "deviation_pct": 11.6
+    },
+    {
+      "cna_name": "JetBrains",
+      "current_count": 51,
+      "deviation_pct": 11.3
     },
     {
       "cna_name": "fedora",
@@ -75,9 +80,19 @@
       "deviation_pct": -1.1
     },
     {
-      "cna_name": "f5",
-      "current_count": 13,
-      "deviation_pct": -4.9
+      "cna_name": "zdi",
+      "current_count": 39,
+      "deviation_pct": -9.9
+    },
+    {
+      "cna_name": "Document Fdn.",
+      "current_count": 7,
+      "deviation_pct": -12.5
+    },
+    {
+      "cna_name": "autodesk",
+      "current_count": 7,
+      "deviation_pct": -23.1
     },
     {
       "cna_name": "imaginationtech",
@@ -85,29 +100,14 @@
       "deviation_pct": -23.1
     },
     {
-      "cna_name": "OpenVPN",
-      "current_count": 3,
-      "deviation_pct": -25.0
-    },
-    {
       "cna_name": "facebook",
       "current_count": 3,
       "deviation_pct": -25.0
     },
     {
-      "cna_name": "Netskope",
-      "current_count": 1,
-      "deviation_pct": -40.0
-    },
-    {
-      "cna_name": "Ubiquiti",
-      "current_count": 6,
-      "deviation_pct": -51.0
-    },
-    {
-      "cna_name": "openssl",
-      "current_count": 5,
-      "deviation_pct": -54.5
+      "cna_name": "puppet",
+      "current_count": 2,
+      "deviation_pct": -36.4
     }
   ]
 }
