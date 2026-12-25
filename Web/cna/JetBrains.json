@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://www.jetbrains.com/privacy-security/issues-fixed/",
   "country": "Czech Republic",
   "scope_type": "",
-  "status": "Declining",
+  "status": "Growth",
   "baseline_avg": 45.82,
-  "current_count": 51,
-  "deviation_pct": 11.3,
-  "days_since_last_cve": 6,
-  "std_dev": 94.08,
+  "current_count": 53,
+  "deviation_pct": 15.7,
+  "days_since_last_cve": 0,
+  "std_dev": 93.88,
   "threshold_low": 22.91,
   "threshold_high": 114.55,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 51,
+      "count": 53,
       "is_current": true
     }
   ]

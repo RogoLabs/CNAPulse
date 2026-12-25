@@ -1,24 +1,14 @@
 {
   "date": "2026-12-25",
-  "generated_at": "2026-12-25T09:56:45.022144",
-  "total_cnas": 627,
-  "cnas_growth": 95,
-  "cnas_normal": 123,
-  "cnas_declining": 229,
-  "cnas_inactive": 180,
+  "generated_at": "2026-12-25T18:24:51.440190",
+  "total_cnas": 619,
+  "cnas_growth": 97,
+  "cnas_normal": 126,
+  "cnas_declining": 224,
+  "cnas_inactive": 172,
   "top_growth": [
     {
-      "cna_name": "Vim",
-      "current_count": 6,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Toshiba",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pointsharp",
+      "cna_name": "obdev",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
@@ -33,13 +23,8 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XONA",
-      "current_count": 2,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Ribose",
-      "current_count": 17,
+      "cna_name": "avaya",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
@@ -48,13 +33,28 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Solidigm",
-      "current_count": 4,
+      "cna_name": "Ribose",
+      "current_count": 17,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "avaya",
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
       "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 39,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XONA",
+      "current_count": 2,
       "deviation_pct": 999999.0
     }
   ],
@@ -65,14 +65,14 @@
       "deviation_pct": 86.7
     },
     {
-      "cna_name": "TQtC",
+      "cna_name": "SolarWinds",
       "current_count": 8,
-      "deviation_pct": 11.6
+      "deviation_pct": 20.0
     },
     {
-      "cna_name": "JetBrains",
-      "current_count": 51,
-      "deviation_pct": 11.3
+      "cna_name": "OpenText",
+      "current_count": 5,
+      "deviation_pct": 2.6
     },
     {
       "cna_name": "fedora",
@@ -80,19 +80,9 @@
       "deviation_pct": -1.1
     },
     {
-      "cna_name": "zdi",
-      "current_count": 39,
-      "deviation_pct": -9.9
-    },
-    {
-      "cna_name": "Document Fdn.",
-      "current_count": 7,
-      "deviation_pct": -12.5
-    },
-    {
-      "cna_name": "autodesk",
-      "current_count": 7,
-      "deviation_pct": -23.1
+      "cna_name": "f5",
+      "current_count": 13,
+      "deviation_pct": -4.9
     },
     {
       "cna_name": "imaginationtech",
@@ -100,14 +90,24 @@
       "deviation_pct": -23.1
     },
     {
+      "cna_name": "OpenVPN",
+      "current_count": 3,
+      "deviation_pct": -25.0
+    },
+    {
       "cna_name": "facebook",
       "current_count": 3,
       "deviation_pct": -25.0
     },
     {
-      "cna_name": "puppet",
-      "current_count": 2,
-      "deviation_pct": -36.4
+      "cna_name": "zte",
+      "current_count": 4,
+      "deviation_pct": -28.9
+    },
+    {
+      "cna_name": "Netskope",
+      "current_count": 1,
+      "deviation_pct": -40.0
     }
   ]
 }
