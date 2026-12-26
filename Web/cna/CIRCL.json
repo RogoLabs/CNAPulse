@@ -6,13 +6,13 @@
   "country": "Luxembourg",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 49.29,
-  "current_count": 72,
-  "deviation_pct": 46.1,
-  "days_since_last_cve": 1,
-  "std_dev": 34.51,
-  "threshold_low": 24.64,
-  "threshold_high": 123.21,
+  "baseline_avg": 49.43,
+  "current_count": 71,
+  "deviation_pct": 43.6,
+  "days_since_last_cve": 2,
+  "std_dev": 34.99,
+  "threshold_low": 24.71,
+  "threshold_high": 123.57,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 96,
+      "count": 97,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 72,
+      "count": 71,
       "is_current": true
     }
   ]

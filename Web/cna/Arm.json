@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://developer.arm.com/Arm%20Security%20Center",
   "country": "UK",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 3.17,
+  "status": "Growth",
+  "baseline_avg": 3.2,
   "current_count": 9,
-  "deviation_pct": 184.2,
-  "days_since_last_cve": 17,
-  "std_dev": 3.49,
-  "threshold_low": 1.58,
-  "threshold_high": 7.92,
+  "deviation_pct": 181.2,
+  "days_since_last_cve": 18,
+  "std_dev": 3.9,
+  "threshold_low": 1.6,
+  "threshold_high": 8.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 3,
+      "count": 0,
       "is_current": false
     },
     {

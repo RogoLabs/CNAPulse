@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://openvpn.net/security-advisories/",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 4.0,
+  "status": "Normal",
+  "baseline_avg": 3.89,
   "current_count": 3,
-  "deviation_pct": -25.0,
-  "days_since_last_cve": 11,
-  "std_dev": 2.55,
-  "threshold_low": 2.0,
-  "threshold_high": 10.0,
+  "deviation_pct": -22.9,
+  "days_since_last_cve": 12,
+  "std_dev": 2.62,
+  "threshold_low": 1.94,
+  "threshold_high": 9.72,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 3,
+      "count": 2,
       "is_current": false
     },
     {
