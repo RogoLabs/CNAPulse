@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://mail.python.org/archives/list/security-announce@python.org/latest",
   "country": "USA",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 5.42,
+  "status": "Normal",
+  "baseline_avg": 5.25,
   "current_count": 1,
-  "deviation_pct": -81.5,
+  "deviation_pct": -81.0,
   "days_since_last_cve": 15,
-  "std_dev": 3.32,
-  "threshold_low": 2.71,
-  "threshold_high": 13.54,
+  "std_dev": 3.33,
+  "threshold_low": 2.62,
+  "threshold_high": 13.12,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 3,
+      "count": 1,
       "is_current": false
     },
     {
