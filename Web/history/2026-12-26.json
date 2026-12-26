@@ -1,20 +1,15 @@
 {
   "date": "2026-12-26",
-  "generated_at": "2026-12-26T00:58:26.584068",
+  "generated_at": "2026-12-26T09:30:47.191316",
   "total_cnas": 619,
-  "cnas_growth": 95,
-  "cnas_normal": 127,
+  "cnas_growth": 94,
+  "cnas_normal": 128,
   "cnas_declining": 225,
   "cnas_inactive": 172,
   "top_growth": [
     {
-      "cna_name": "AISLE",
-      "current_count": 154,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Kludex",
-      "current_count": 7,
+      "cna_name": "TrueNAS",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
@@ -23,8 +18,33 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "avaya",
-      "current_count": 1,
+      "cna_name": "Cyberwatch",
+      "current_count": 20,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pointsharp",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "AISLE",
+      "current_count": 154,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Solidigm",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Vim",
+      "current_count": 6,
       "deviation_pct": 999999.0
     },
     {
@@ -35,26 +55,6 @@
     {
       "cna_name": "KSAcademy",
       "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Solidigm",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Toshiba",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "XWiki",
-      "current_count": 39,
       "deviation_pct": 999999.0
     }
   ],
