@@ -6,13 +6,13 @@
   "country": "Greece",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 10.91,
-  "current_count": 31,
-  "deviation_pct": 184.2,
+  "baseline_avg": 12.5,
+  "current_count": 26,
+  "deviation_pct": 108.0,
   "days_since_last_cve": 8,
-  "std_dev": 13.68,
-  "threshold_low": 5.45,
-  "threshold_high": 27.27,
+  "std_dev": 15.36,
+  "threshold_low": 6.25,
+  "threshold_high": 31.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 48,
+      "count": 53,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 31,
+      "count": 26,
       "is_current": true
     }
   ]
