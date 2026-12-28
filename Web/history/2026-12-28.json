@@ -1,50 +1,25 @@
 {
   "date": "2026-12-28",
-  "generated_at": "2026-12-28T00:40:51.358260",
-  "total_cnas": 619,
-  "cnas_growth": 93,
-  "cnas_normal": 126,
-  "cnas_declining": 227,
-  "cnas_inactive": 173,
+  "generated_at": "2026-12-28T10:55:44.427626",
+  "total_cnas": 627,
+  "cnas_growth": 89,
+  "cnas_normal": 125,
+  "cnas_declining": 232,
+  "cnas_inactive": 181,
   "top_growth": [
-    {
-      "cna_name": "avaya",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pointsharp",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "KSAcademy",
-      "current_count": 2,
-      "deviation_pct": 999999.0
-    },
     {
       "cna_name": "Yealink",
       "current_count": 6,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XWiki",
-      "current_count": 39,
+      "cna_name": "XONA",
+      "current_count": 2,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Ribose",
-      "current_count": 17,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Solidigm",
-      "current_count": 4,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Kludex",
-      "current_count": 7,
+      "cna_name": "avaya",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
@@ -53,61 +28,86 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "obdev",
+      "cna_name": "Solidigm",
+      "current_count": 4,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Pentaho",
       "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "iManage",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Vim",
+      "current_count": 12,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "KSAcademy",
+      "current_count": 2,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Kludex",
+      "current_count": 7,
       "deviation_pct": 999999.0
     }
   ],
   "top_declining": [
+    {
+      "cna_name": "ENISA",
+      "current_count": 26,
+      "deviation_pct": 108.0
+    },
     {
       "cna_name": "atlassian",
       "current_count": 7,
       "deviation_pct": 86.7
     },
     {
-      "cna_name": "OpenText",
+      "cna_name": "PostgreSQL",
+      "current_count": 44,
+      "deviation_pct": 85.0
+    },
+    {
+      "cna_name": "JetBrains",
+      "current_count": 53,
+      "deviation_pct": 15.7
+    },
+    {
+      "cna_name": "microfocus",
       "current_count": 5,
       "deviation_pct": 15.4
     },
     {
-      "cna_name": "SolarWinds",
-      "current_count": 8,
-      "deviation_pct": 6.7
-    },
-    {
-      "cna_name": "f5",
-      "current_count": 13,
-      "deviation_pct": -4.9
-    },
-    {
-      "cna_name": "OpenVPN",
-      "current_count": 3,
-      "deviation_pct": -14.3
-    },
-    {
-      "cna_name": "fedora",
+      "cna_name": "TQtC",
       "current_count": 7,
-      "deviation_pct": -24.7
+      "deviation_pct": 8.9
     },
     {
-      "cna_name": "autodesk",
-      "current_count": 6,
-      "deviation_pct": -28.3
-    },
-    {
-      "cna_name": "zte",
-      "current_count": 4,
-      "deviation_pct": -28.9
-    },
-    {
-      "cna_name": "imaginationtech",
-      "current_count": 4,
-      "deviation_pct": -37.3
-    },
-    {
-      "cna_name": "Silabs",
+      "cna_name": "facebook",
       "current_count": 3,
-      "deviation_pct": -38.9
+      "deviation_pct": -3.2
+    },
+    {
+      "cna_name": "hpe",
+      "current_count": 39,
+      "deviation_pct": -11.7
+    },
+    {
+      "cna_name": "Document Fdn.",
+      "current_count": 7,
+      "deviation_pct": -12.5
+    },
+    {
+      "cna_name": "zdi",
+      "current_count": 32,
+      "deviation_pct": -27.1
     }
   ]
 }

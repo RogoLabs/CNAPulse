@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://cert.pl/cve/",
   "country": "Poland",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 33.5,
-  "current_count": 47,
-  "deviation_pct": 40.3,
-  "days_since_last_cve": 4,
-  "std_dev": 17.06,
+  "current_count": 48,
+  "deviation_pct": 43.3,
+  "days_since_last_cve": 0,
+  "std_dev": 16.68,
   "threshold_low": 16.75,
   "threshold_high": 83.75,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 47,
+      "count": 48,
       "is_current": true
     }
   ]

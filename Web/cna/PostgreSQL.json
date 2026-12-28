@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://www.postgresql.org/support/security/",
   "country": "Canada",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Declining",
   "baseline_avg": 23.78,
   "current_count": 44,
   "deviation_pct": 85.0,

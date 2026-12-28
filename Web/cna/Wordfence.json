@@ -6,17 +6,17 @@
   "country": "USA",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 394.42,
+  "baseline_avg": 393.83,
   "current_count": 604,
-  "deviation_pct": 53.1,
-  "days_since_last_cve": 4,
-  "std_dev": 127.72,
-  "threshold_low": 197.21,
-  "threshold_high": 986.04,
+  "deviation_pct": 53.4,
+  "days_since_last_cve": 5,
+  "std_dev": 120.06,
+  "threshold_low": 196.92,
+  "threshold_high": 984.58,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 363,
+      "count": 356,
       "is_current": false
     },
     {
