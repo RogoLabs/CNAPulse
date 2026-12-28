@@ -5,18 +5,18 @@
   "cna_advisory_url": "",
   "country": "",
   "scope_type": "",
-  "status": "Declining",
-  "baseline_avg": 6.43,
-  "current_count": 7,
-  "deviation_pct": 8.9,
+  "status": "Normal",
+  "baseline_avg": 7.33,
+  "current_count": 8,
+  "deviation_pct": 9.1,
   "days_since_last_cve": 0,
-  "std_dev": 6.19,
-  "threshold_low": 3.21,
-  "threshold_high": 16.07,
+  "std_dev": 6.25,
+  "threshold_low": 3.67,
+  "threshold_high": 18.33,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 1,
+      "count": 0,
       "is_current": false
     },
     {
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 7,
+      "count": 8,
       "is_current": true
     }
   ]

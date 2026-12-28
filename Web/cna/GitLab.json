@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://gitlab.com/gitlab-org/cves",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 48.17,
-  "current_count": 63,
-  "deviation_pct": 30.8,
+  "current_count": 66,
+  "deviation_pct": 37.0,
   "days_since_last_cve": 0,
-  "std_dev": 32.04,
+  "std_dev": 31.82,
   "threshold_low": 24.08,
   "threshold_high": 120.42,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 63,
+      "count": 66,
       "is_current": true
     }
   ]

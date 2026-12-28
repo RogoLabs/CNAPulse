@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://support.hcl-software.com/community?id=community_forum&sys_id=038a2b921b7bb34c77761fc58d4bcb0d",
   "country": "India",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Growth",
   "baseline_avg": 24.67,
-  "current_count": 43,
-  "deviation_pct": 74.3,
-  "days_since_last_cve": 6,
-  "std_dev": 15.6,
+  "current_count": 46,
+  "deviation_pct": 86.5,
+  "days_since_last_cve": 0,
+  "std_dev": 16.32,
   "threshold_low": 12.33,
   "threshold_high": 61.67,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 43,
+      "count": 46,
       "is_current": true
     }
   ]

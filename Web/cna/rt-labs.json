@@ -6,13 +6,13 @@
   "country": "Sweden",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 41.0,
+  "baseline_avg": 20.5,
   "current_count": 1,
-  "deviation_pct": -97.6,
+  "deviation_pct": -95.1,
   "days_since_last_cve": 10,
   "std_dev": null,
-  "threshold_low": 20.5,
-  "threshold_high": 102.5,
+  "threshold_low": 10.25,
+  "threshold_high": 51.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",

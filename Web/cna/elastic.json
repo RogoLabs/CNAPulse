@@ -6,13 +6,13 @@
   "country": "Netherlands",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 20.64,
+  "baseline_avg": 18.92,
   "current_count": 42,
-  "deviation_pct": 103.5,
+  "deviation_pct": 122.0,
   "days_since_last_cve": 5,
-  "std_dev": 18.11,
-  "threshold_low": 10.32,
-  "threshold_high": 51.59,
+  "std_dev": 16.8,
+  "threshold_low": 9.46,
+  "threshold_high": 47.29,
   "timeline_13months": [
     {
       "month": "Days 390-360",
