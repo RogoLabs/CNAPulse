@@ -9,8 +9,8 @@
   "baseline_avg": 39.55,
   "current_count": 124,
   "deviation_pct": 213.6,
-  "days_since_last_cve": 0,
-  "std_dev": 31.42,
+  "days_since_last_cve": 1,
+  "std_dev": 31.38,
   "threshold_low": 19.77,
   "threshold_high": 98.86,
   "timeline_13months": [
