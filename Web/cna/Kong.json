@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://konghq.com/compliance/psa",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 4.5,
-  "current_count": 11,
-  "deviation_pct": 144.4,
-  "days_since_last_cve": 13,
-  "std_dev": 3.94,
-  "threshold_low": 2.25,
-  "threshold_high": 11.25,
+  "status": "Normal",
+  "baseline_avg": 5.5,
+  "current_count": 5,
+  "deviation_pct": -9.1,
+  "days_since_last_cve": 14,
+  "std_dev": 5.89,
+  "threshold_low": 2.75,
+  "threshold_high": 13.75,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -71,12 +71,12 @@
     },
     {
       "month": "Days 60-30",
-      "count": 10,
+      "count": 16,
       "is_current": false
     },
     {
       "month": "Last 30 Days",
-      "count": 11,
+      "count": 5,
       "is_current": true
     }
   ]

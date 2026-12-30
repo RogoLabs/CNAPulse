@@ -1,40 +1,25 @@
 {
   "date": "2026-12-30",
-  "generated_at": "2026-12-30T13:46:50.957386",
+  "generated_at": "2026-12-30T21:04:58.164140",
   "total_cnas": 619,
-  "cnas_growth": 100,
-  "cnas_normal": 128,
-  "cnas_declining": 219,
+  "cnas_growth": 99,
+  "cnas_normal": 126,
+  "cnas_declining": 222,
   "cnas_inactive": 172,
   "top_growth": [
-    {
-      "cna_name": "NIBEGroup",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
     {
       "cna_name": "XONA",
       "current_count": 2,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Solidigm",
-      "current_count": 4,
+      "cna_name": "Toshiba",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "obdev",
-      "current_count": 3,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "iManage",
-      "current_count": 3,
+      "cna_name": "Yealink",
+      "current_count": 6,
       "deviation_pct": 999999.0
     },
     {
@@ -48,13 +33,28 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
-      "current_count": 1,
+      "cna_name": "Stryker",
+      "current_count": 3,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "obdev",
+      "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
       "cna_name": "Linaro",
       "current_count": 10,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "TrueNAS",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Vim",
+      "current_count": 12,
       "deviation_pct": 999999.0
     }
   ],
