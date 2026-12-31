@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.openssl.org/news/vulnerabilities.html",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 11.0,
-  "current_count": 9,
-  "deviation_pct": -18.2,
-  "days_since_last_cve": 1,
-  "std_dev": 5.54,
-  "threshold_low": 5.5,
-  "threshold_high": 27.5,
+  "status": "Declining",
+  "baseline_avg": 11.57,
+  "current_count": 5,
+  "deviation_pct": -56.8,
+  "days_since_last_cve": 2,
+  "std_dev": 6.08,
+  "threshold_low": 5.79,
+  "threshold_high": 28.93,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 9,
+      "count": 5,
       "is_current": true
     }
   ]

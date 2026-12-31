@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://global.abb/group/en/technology/cyber-security/alerts-and-notifications",
   "country": "Switzerland",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 3.67,
-  "current_count": 7,
-  "deviation_pct": 90.9,
+  "status": "Declining",
+  "baseline_avg": 4.11,
+  "current_count": 3,
+  "deviation_pct": -27.0,
   "days_since_last_cve": 15,
-  "std_dev": 1.94,
-  "threshold_low": 1.83,
-  "threshold_high": 9.17,
+  "std_dev": 2.62,
+  "threshold_low": 2.06,
+  "threshold_high": 10.28,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 7,
+      "count": 3,
       "is_current": true
     }
   ]
