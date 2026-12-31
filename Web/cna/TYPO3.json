@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://advisories.typo3.org/",
   "country": "Switzerland",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 9.3,
-  "current_count": 63,
-  "deviation_pct": 577.4,
-  "days_since_last_cve": 15,
-  "std_dev": 8.39,
-  "threshold_low": 4.65,
-  "threshold_high": 23.25,
+  "status": "Normal",
+  "baseline_avg": 11.7,
+  "current_count": 39,
+  "deviation_pct": 233.3,
+  "days_since_last_cve": 16,
+  "std_dev": 13.0,
+  "threshold_low": 5.85,
+  "threshold_high": 29.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 63,
+      "count": 39,
       "is_current": true
     }
   ]

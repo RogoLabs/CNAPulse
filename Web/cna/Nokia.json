@@ -6,13 +6,13 @@
   "country": "Finland",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 2.71,
-  "current_count": 17,
-  "deviation_pct": 526.3,
-  "days_since_last_cve": 2,
-  "std_dev": 1.25,
-  "threshold_low": 1.36,
-  "threshold_high": 6.79,
+  "baseline_avg": 3.14,
+  "current_count": 14,
+  "deviation_pct": 345.5,
+  "days_since_last_cve": 3,
+  "std_dev": 1.77,
+  "threshold_low": 1.57,
+  "threshold_high": 7.86,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 17,
+      "count": 14,
       "is_current": true
     }
   ]

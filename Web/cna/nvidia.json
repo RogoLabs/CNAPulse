@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.nvidia.com/en-us/security/",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 37.25,
-  "current_count": 45,
-  "deviation_pct": 20.8,
+  "status": "Normal",
+  "baseline_avg": 37.33,
+  "current_count": 44,
+  "deviation_pct": 17.9,
   "days_since_last_cve": 8,
-  "std_dev": 37.16,
-  "threshold_low": 18.62,
-  "threshold_high": 93.12,
+  "std_dev": 37.19,
+  "threshold_low": 18.67,
+  "threshold_high": 93.33,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 45,
+      "count": 44,
       "is_current": true
     }
   ]

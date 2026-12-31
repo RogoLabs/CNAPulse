@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://support.hpe.com/portal/site/hpsc/public/kb/secBullArchive/",
   "country": "USA",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 44.18,
-  "current_count": 39,
-  "deviation_pct": -11.7,
+  "status": "Declining",
+  "baseline_avg": 44.27,
+  "current_count": 38,
+  "deviation_pct": -14.2,
   "days_since_last_cve": 12,
-  "std_dev": 50.67,
-  "threshold_low": 22.09,
-  "threshold_high": 110.45,
+  "std_dev": 50.75,
+  "threshold_low": 22.14,
+  "threshold_high": 110.68,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 39,
+      "count": 38,
       "is_current": true
     }
   ]

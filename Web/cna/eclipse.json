@@ -6,13 +6,13 @@
   "country": "Belgium",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 24.55,
-  "current_count": 78,
-  "deviation_pct": 217.8,
+  "baseline_avg": 24.64,
+  "current_count": 77,
+  "deviation_pct": 212.5,
   "days_since_last_cve": 10,
-  "std_dev": 28.47,
-  "threshold_low": 12.27,
-  "threshold_high": 61.36,
+  "std_dev": 28.4,
+  "threshold_low": 12.32,
+  "threshold_high": 61.59,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 78,
+      "count": 77,
       "is_current": true
     }
   ]

@@ -6,13 +6,13 @@
   "country": "China",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 17.3,
-  "current_count": 32,
-  "deviation_pct": 85.0,
-  "days_since_last_cve": 5,
-  "std_dev": 7.99,
-  "threshold_low": 8.65,
-  "threshold_high": 43.25,
+  "baseline_avg": 18.0,
+  "current_count": 25,
+  "deviation_pct": 38.9,
+  "days_since_last_cve": 6,
+  "std_dev": 8.98,
+  "threshold_low": 9.0,
+  "threshold_high": 45.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 32,
+      "count": 25,
       "is_current": true
     }
   ]

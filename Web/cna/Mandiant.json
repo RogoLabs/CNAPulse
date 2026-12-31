@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://github.com/mandiant/Vulnerability-Disclosures",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 4.67,
   "current_count": 8,
   "deviation_pct": 71.4,
