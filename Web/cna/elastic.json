@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.elastic.co/community/security",
   "country": "Netherlands",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 20.75,
-  "current_count": 20,
-  "deviation_pct": -3.6,
-  "days_since_last_cve": 8,
-  "std_dev": 23.75,
-  "threshold_low": 10.38,
-  "threshold_high": 51.88,
+  "status": "Declining",
+  "baseline_avg": 21.33,
+  "current_count": 13,
+  "deviation_pct": -39.1,
+  "days_since_last_cve": 9,
+  "std_dev": 24.66,
+  "threshold_low": 10.67,
+  "threshold_high": 53.33,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 20,
+      "count": 13,
       "is_current": true
     }
   ]
