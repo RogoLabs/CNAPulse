@@ -5,7 +5,7 @@
   "cna_advisory_url": "https://www.imaginationtech.com/gpu-driver-vulnerabilities/",
   "country": "UK",
   "scope_type": "",
-  "status": "Normal",
+  "status": "Declining",
   "baseline_avg": 5.1,
   "current_count": 4,
   "deviation_pct": -21.6,

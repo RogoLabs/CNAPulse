@@ -6,13 +6,13 @@
   "country": "Canada",
   "scope_type": "",
   "status": "Growth",
-  "baseline_avg": 10.36,
-  "current_count": 41,
-  "deviation_pct": 295.6,
-  "days_since_last_cve": 10,
-  "std_dev": 6.28,
-  "threshold_low": 5.18,
-  "threshold_high": 25.91,
+  "baseline_avg": 11.73,
+  "current_count": 26,
+  "deviation_pct": 121.7,
+  "days_since_last_cve": 11,
+  "std_dev": 9.74,
+  "threshold_low": 5.86,
+  "threshold_high": 29.32,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 41,
+      "count": 26,
       "is_current": true
     }
   ]

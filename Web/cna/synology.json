@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.synology.com/en-global/security/advisory",
   "country": "Taiwan",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 11.14,
-  "current_count": 14,
-  "deviation_pct": 25.6,
+  "status": "Declining",
+  "baseline_avg": 11.57,
+  "current_count": 11,
+  "deviation_pct": -4.9,
   "days_since_last_cve": 29,
-  "std_dev": 12.09,
-  "threshold_low": 5.57,
-  "threshold_high": 27.86,
+  "std_dev": 12.86,
+  "threshold_low": 5.79,
+  "threshold_high": 28.93,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 14,
+      "count": 11,
       "is_current": true
     }
   ]
