@@ -6,13 +6,13 @@
   "country": "Uzbekistan",
   "scope_type": "",
   "status": "Declining",
-  "baseline_avg": 35.17,
+  "baseline_avg": 26.38,
   "current_count": 5,
-  "deviation_pct": -85.8,
+  "deviation_pct": -81.0,
   "days_since_last_cve": 28,
-  "std_dev": 67.83,
-  "threshold_low": 17.58,
-  "threshold_high": 87.92,
+  "std_dev": 57.53,
+  "threshold_low": 13.19,
+  "threshold_high": 65.94,
   "timeline_13months": [
     {
       "month": "Days 390-360",
