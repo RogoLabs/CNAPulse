@@ -6,17 +6,17 @@
   "country": "China",
   "scope_type": "",
   "status": "Normal",
-  "baseline_avg": 16.36,
+  "baseline_avg": 16.4,
   "current_count": 25,
-  "deviation_pct": 52.8,
-  "days_since_last_cve": 7,
-  "std_dev": 7.15,
-  "threshold_low": 8.18,
-  "threshold_high": 40.91,
+  "deviation_pct": 52.4,
+  "days_since_last_cve": 8,
+  "std_dev": 6.98,
+  "threshold_low": 8.2,
+  "threshold_high": 41.0,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 16,
+      "count": 0,
       "is_current": false
     },
     {

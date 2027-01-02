@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.unisoc.com/en_us/secy/announcement",
   "country": "China",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 4.83,
-  "current_count": 18,
-  "deviation_pct": 272.4,
-  "days_since_last_cve": 9,
-  "std_dev": 2.93,
-  "threshold_low": 2.42,
-  "threshold_high": 12.08,
+  "status": "Declining",
+  "baseline_avg": 7.67,
+  "current_count": 1,
+  "deviation_pct": -87.0,
+  "days_since_last_cve": 10,
+  "std_dev": 6.65,
+  "threshold_low": 3.83,
+  "threshold_high": 19.17,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 18,
+      "count": 1,
       "is_current": true
     }
   ]

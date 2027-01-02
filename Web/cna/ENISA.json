@@ -5,18 +5,18 @@
   "cna_advisory_url": "https://github.com/enisaeu/CNW/tree/main/advisories",
   "country": "Greece",
   "scope_type": "",
-  "status": "Normal",
-  "baseline_avg": 12.09,
+  "status": "Growth",
+  "baseline_avg": 12.5,
   "current_count": 19,
-  "deviation_pct": 57.1,
-  "days_since_last_cve": 0,
-  "std_dev": 17.3,
-  "threshold_low": 6.05,
-  "threshold_high": 30.23,
+  "deviation_pct": 52.0,
+  "days_since_last_cve": 1,
+  "std_dev": 17.93,
+  "threshold_low": 6.25,
+  "threshold_high": 31.25,
   "timeline_13months": [
     {
       "month": "Days 390-360",
-      "count": 8,
+      "count": 0,
       "is_current": false
     },
     {

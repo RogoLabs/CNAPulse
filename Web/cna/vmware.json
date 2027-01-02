@@ -5,14 +5,14 @@
   "cna_advisory_url": "https://www.broadcom.com/support/vmware-security-advisories",
   "country": "USA",
   "scope_type": "",
-  "status": "Growth",
-  "baseline_avg": 36.82,
-  "current_count": 37,
-  "deviation_pct": 0.5,
+  "status": "Normal",
+  "baseline_avg": 38.82,
+  "current_count": 15,
+  "deviation_pct": -61.4,
   "days_since_last_cve": 15,
-  "std_dev": 41.13,
-  "threshold_low": 18.41,
-  "threshold_high": 92.05,
+  "std_dev": 45.8,
+  "threshold_low": 19.41,
+  "threshold_high": 97.05,
   "timeline_13months": [
     {
       "month": "Days 390-360",
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 37,
+      "count": 15,
       "is_current": true
     }
   ]

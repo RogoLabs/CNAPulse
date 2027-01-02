@@ -1,20 +1,20 @@
 {
   "date": "2027-01-02",
-  "generated_at": "2027-01-02T05:02:49.390571",
+  "generated_at": "2027-01-02T13:09:00.975904",
   "total_cnas": 617,
-  "cnas_growth": 102,
-  "cnas_normal": 115,
-  "cnas_declining": 230,
+  "cnas_growth": 99,
+  "cnas_normal": 114,
+  "cnas_declining": 234,
   "cnas_inactive": 170,
   "top_growth": [
     {
-      "cna_name": "Cyberwatch",
-      "current_count": 20,
+      "cna_name": "KSAcademy",
+      "current_count": 2,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Solidigm",
-      "current_count": 4,
+      "cna_name": "XONA",
+      "current_count": 2,
       "deviation_pct": 999999.0
     },
     {
@@ -23,23 +23,18 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Toshiba",
-      "current_count": 1,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Linaro",
-      "current_count": 10,
-      "deviation_pct": 999999.0
-    },
-    {
-      "cna_name": "Pentaho",
+      "cna_name": "obdev",
       "current_count": 3,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "iManage",
-      "current_count": 3,
+      "cna_name": "Vim",
+      "current_count": 12,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "XWiki",
+      "current_count": 55,
       "deviation_pct": 999999.0
     },
     {
@@ -48,13 +43,18 @@
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "Ribose",
-      "current_count": 17,
+      "cna_name": "NIBEGroup",
+      "current_count": 1,
       "deviation_pct": 999999.0
     },
     {
-      "cna_name": "XONA",
-      "current_count": 2,
+      "cna_name": "avaya",
+      "current_count": 1,
+      "deviation_pct": 999999.0
+    },
+    {
+      "cna_name": "Ribose",
+      "current_count": 17,
       "deviation_pct": 999999.0
     }
   ],
@@ -75,6 +75,11 @@
       "deviation_pct": -3.3
     },
     {
+      "cna_name": "TV",
+      "current_count": 5,
+      "deviation_pct": -16.7
+    },
+    {
       "cna_name": "ABB",
       "current_count": 3,
       "deviation_pct": -18.9
@@ -88,11 +93,6 @@
       "cna_name": "Zyxel",
       "current_count": 3,
       "deviation_pct": -31.4
-    },
-    {
-      "cna_name": "synology",
-      "current_count": 8,
-      "deviation_pct": -33.3
     },
     {
       "cna_name": "Foxit",
