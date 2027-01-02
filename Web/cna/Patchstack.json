@@ -5,12 +5,12 @@
   "cna_advisory_url": "https://patchstack.com/database/",
   "country": "Estonia",
   "scope_type": "",
-  "status": "Growth",
+  "status": "Normal",
   "baseline_avg": 571.0,
-  "current_count": 1607,
-  "deviation_pct": 181.4,
-  "days_since_last_cve": 1,
-  "std_dev": 274.73,
+  "current_count": 1635,
+  "deviation_pct": 186.3,
+  "days_since_last_cve": 0,
+  "std_dev": 275.01,
   "threshold_low": 285.5,
   "threshold_high": 1427.5,
   "timeline_13months": [
@@ -76,7 +76,7 @@
     },
     {
       "month": "Last 30 Days",
-      "count": 1607,
+      "count": 1635,
       "is_current": true
     }
   ]
